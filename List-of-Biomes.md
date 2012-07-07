@@ -100,10 +100,48 @@ _Screenshot soon_
 
 **Mini Jungle**
 
-Mildly varied terrain, extremely lush, Ocelots and Chickens spawn here, keep watch for quicksand, greenish tint to the water, basically really fun. :D
+Mildly varied terrain, extremely lush, Ocelots and Chickens spawn here, keep watch for quicksand, greenish tint to the water, temperature value shared with the Jungle biome, basically really fun. :D
 
 _Screenshot soon_
 
 --------------------------------------------------------------------------------------------------------------
 
 **Mountain Desert**
+
+Mountainous terrain, contains tiny cacti, lifeless, temperature value of the desert hills biome, in general a really mountainous and more interesting desert.
+
+_Screenshot soon_
+
+--------------------------------------------------------------------------------------------------------------
+
+**Mountain Ridge**
+
+Mountainous area, red rock blocks for soil, bushy brown grass scattered about.
+
+_Screenshot soon_
+
+--------------------------------------------------------------------------------------------------------------
+
+**Mountain Taiga**
+
+Mountainous version of the taiga biome, temperature value of the taiga biome, wolves can be found here.
+
+_Screenshot soon_
+
+--------------------------------------------------------------------------------------------------------------
+
+**Pine Forest**
+
+Designed to resemble the taiga biome of Minecraft beta 1.8, flat-ish terrain, shared temperature value with the Forest biome, WOLVES.
+
+_Screenshot soon_
+
+--------------------------------------------------------------------------------------------------------------
+
+**Rainforest**
+
+Quite mountainous at times, contains ferns, temperature value of 1.1F, one of my favourites.
+
+_Screenshot soon_
+
+--------------------------------------------------------------------------------------------------------------
