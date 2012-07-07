@@ -124,7 +124,7 @@ _Screenshot soon_
 
 **Mountain Taiga**
 
-Mountainous version of the taiga biome, temperature value of the taiga biome, wolves can be found here.
+Mountainous version of the taiga biome, temperature value of the taiga biome, wolves can be found here, nice and snowy.
 
 _Screenshot soon_
 
@@ -145,3 +145,81 @@ Quite mountainous at times, contains ferns, temperature value of 1.1F, one of my
 _Screenshot soon_
 
 --------------------------------------------------------------------------------------------------------------
+
+**Redwood Forest**
+
+Terrain coded for smooth mountains, contains towering redwood trees, temperature value of 1.1F, looks amazing.
+
+_Screenshot soon_
+
+--------------------------------------------------------------------------------------------------------------
+
+**Redwood Lush**
+
+Almost the same as redwood forests, contains fir trees in addition to redwood, contains ferns, temperature value of 1.1F.
+
+_Screenshot soon_
+
+--------------------------------------------------------------------------------------------------------------
+
+**Savanna**
+
+Very flat biome, lots of tall grass, acacia trees generate here, temperature value of 2.0F.
+
+_Screenshot soon_
+
+--------------------------------------------------------------------------------------------------------------
+
+**Shrubland**
+
+Designed to resemble the shrublands of Minecraft beta 1.7.3-, somewhat flat terrain, temperature value of 0.4F, no trees.
+
+_Screenshot soon_
+
+--------------------------------------------------------------------------------------------------------------
+
+**Snow Forest**
+
+First biome coded, mildly varied terrain, temperature value shared with the taiga hills biome, wolves can be found here, nice and snowy.
+
+_Screenshot soon_
+
+--------------------------------------------------------------------------------------------------------------
+
+**Snowy Rainforest**
+
+Average terrain, shared temperature value of taiga hills, lots of mushrooms generate here, snow! :D
+
+_Screenshot soon_
+
+--------------------------------------------------------------------------------------------------------------
+
+**Temperate Rainforest**
+
+Modelled after Vancouver, massive fir trees everywhere, ferns, wolves, mushrooms, temperature value of 0.6F, slightly mountainous terrain.
+
+_Screenshot soon_
+
+--------------------------------------------------------------------------------------------------------------
+
+**Tundra**
+
+Designed to resemble the tundra from Minecraft beta 1.7.3-, no foliage or animals whatsoever, temperature value of 0.0F, mostly flat terrain.
+
+_Screenshot soon_
+
+--------------------------------------------------------------------------------------------------------------
+
+**Wasteland**
+
+Dry hell, uses cracked sand blocks for soil to create a "spreading wasteland" effect, shares temperature value with the desert, dead grass scattered about, very flat terrain, brown murky water, no animals spawn here.
+
+_Screenshot soon_
+
+--------------------------------------------------------------------------------------------------------------
+
+**Woodlands**
+
+This biome is pretty nice, same temperature value as the forest biome, mostly flat terrain, wolves spawn here, nice and lush with grass and other ExtrabiomesXL foliage.
+
+_Screenshot soon_
