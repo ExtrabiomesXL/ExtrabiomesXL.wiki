@@ -41,7 +41,7 @@ _Screenshots for all custom flowers coming soon_
 
 Just like the saplings in vanilla Minecraft, these are dropped from the proper corresponding decaying leaves of ExtrabiomesXL's trees, and can be planted and grown using bonemeal. There are saplings for all the autumn trees, fir trees, redwood trees, and acacia trees.
 
-_Screenshots soon_
+_Screenshot soon_
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -49,7 +49,7 @@ _Screenshots soon_
 
 Quicksand generates as deep pits in Mini Jungles (any others?). Walk on a quicksand block, and you will slowly sink. Make sure to dig your way out (there's no rising), or you will suffocate.
 
-_Screenshots soon_
+_Screenshot soon_
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -57,6 +57,6 @@ _Screenshots soon_
 
 Red Rock is an aesthetic block that serves as the soil for Mountain Ridge biomes. There are plans for valid uses for this block in the works.
 
-_Screenshots soon_
+_Screenshot soon_
 
 --------------------------------------------------------------------------------------------------------------
