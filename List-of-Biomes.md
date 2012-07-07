@@ -34,4 +34,76 @@ Exactly the same as the Jungles in vanilla Minecraft, just _really_ mountainous.
 
 --------------------------------------------------------------------------------------------------------------
 
-brb with moar
+**Forested Hills**
+
+Basic biome, average terrain, contains wolves, shares temperature value with the forest biome.
+
+_Screenshot soon_
+
+--------------------------------------------------------------------------------------------------------------
+
+**Forested Island**
+
+Somewhat unique biome, scattered islands raised from the water (assuming I've done my job right), shares temperature value with the forest biome. WOLVES!
+
+_Screenshot soon_
+
+--------------------------------------------------------------------------------------------------------------
+
+**Glacier**
+
+Arguably the most favoured biome in ExtrabiomesXL, massive mountainous region, ice blocks topped with snow blocks for soil, temperature value of 0.0F, no life whatsoever.
+
+_Screenshot soon_
+
+--------------------------------------------------------------------------------------------------------------
+
+**Green Hills**
+
+Tons of white and orange flowers, varied terrain, same temperature value as the forest biome, unintentional Sonic relation. :/
+
+_Screenshot soon_
+
+--------------------------------------------------------------------------------------------------------------
+
+**Green Swamp**
+
+Taller trees than the usual swamp trees, green grass, shared temperature value of the swamp biome, mushrooms, leaf piles, hydrangeas and cattails can be found in these biomes.
+
+_Screenshot soon_
+
+--------------------------------------------------------------------------------------------------------------
+
+**Ice Wasteland**
+
+Flat barren terrain, snow blocks piled all over as soil, temperature value of 0.1F, no life at all.
+
+_Screenshot soon_
+
+--------------------------------------------------------------------------------------------------------------
+
+**Marsh**
+
+Advanced terrain code by TDWP_FTW, shared temperature value with the swamp biome.
+
+_Screenshot soon_
+
+--------------------------------------------------------------------------------------------------------------
+
+**Meadow**
+
+Flat terrain, packed with tall grass and various flowers, so bloody green.
+
+_Screenshot soon_
+
+--------------------------------------------------------------------------------------------------------------
+
+**Mini Jungle**
+
+Mildly varied terrain, extremely lush, Ocelots and Chickens spawn here, keep watch for quicksand, greenish tint to the water, basically really fun. :D
+
+_Screenshot soon_
+
+--------------------------------------------------------------------------------------------------------------
+
+**Mountain Desert**
