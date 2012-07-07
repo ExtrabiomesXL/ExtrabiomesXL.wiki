@@ -12,7 +12,7 @@ _Screenshot soon_
 
 **Cracked Sand**
 
-Aesthetic blocks that serve the purpose of soil for Wastelands. When exposed to sunlight, Cracked Sand can spread to dirt, sand and sandstone blocks (verification that this is correct?), causing a "spreading wasteland" effect. Plans are currently in place for future uses for Cracked Sand.
+Aesthetic blocks that serve the purpose of soil for Wastelands. When exposed to sunlight, Cracked Sand can spread to dirt, sand and sandstone blocks (verification that this is correct?), causing a "spreading wasteland" effect. Cracked Sand will also cause tilled soil to dry to dirt. Plans are currently in place for future uses for Cracked Sand.
 
 _Screenshot soon_
 
