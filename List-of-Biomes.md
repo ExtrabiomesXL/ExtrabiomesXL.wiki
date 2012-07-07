@@ -223,3 +223,5 @@ _Screenshot soon_
 This biome is pretty nice, same temperature value as the forest biome, mostly flat terrain, wolves spawn here, nice and lush with grass and other ExtrabiomesXL foliage.
 
 _Screenshot soon_
+
+--------------------------------------------------------------------------------------------------------------
