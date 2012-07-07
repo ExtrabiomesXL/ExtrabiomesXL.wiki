@@ -6,7 +6,7 @@ Here's a comprehensive list of the 28 biomes ExtrabiomesXL adds to Minecraft in 
 
 Mountainous rocky regions, scattered fir trees and a temperature value of -0.1F. Extremely snowy.
 
-_Screenshot will be added here soon_
+![Alpine biome](http://i.imgur.com/be2FYl.jpg)
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -14,7 +14,7 @@ _Screenshot will be added here soon_
 
 Mostly flat terrain with some mountains of varying height, exclusive brown, orange, purple and yellow trees of small and large sizes and a temperature value of vanilla Minecraft's forest. You can find mushrooms and wolves scattered about. :D
 
-_Screenshot will be added here soon_
+![Autumn Woods biome](http://i.imgur.com/0mfVcl.jpg)
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -22,7 +22,7 @@ _Screenshot will be added here soon_
 
 Flat for the most part, with some occasional hills, only Birch Trees will generate and a temperature value  of 0.7F.
 
-_Screenshot will be added here soon_
+![Birch Forest biome](http://i.imgur.com/h03Jql.jpg)
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -30,7 +30,7 @@ _Screenshot will be added here soon_
 
 Exactly the same as the Jungles in vanilla Minecraft, just _really_ mountainous.
 
-_Screenshot will be added here soon_
+![Extreme Jungle biome](http://i.imgur.com/PKN1dl.jpg)
 
 --------------------------------------------------------------------------------------------------------------
 
