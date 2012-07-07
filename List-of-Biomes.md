@@ -26,4 +26,12 @@ _Screenshot will be added here soon_
 
 --------------------------------------------------------------------------------------------------------------
 
-Have to leave off here, 'cause Ubuntu is installing updates. :/
+**Extreme Jungle**
+
+Exactly the same as the Jungles in vanilla Minecraft, just _really_ mountainous.
+
+_Screenshot will be added here soon_
+
+--------------------------------------------------------------------------------------------------------------
+
+brb with moar
