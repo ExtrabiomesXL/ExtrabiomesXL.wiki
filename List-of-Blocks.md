@@ -12,7 +12,7 @@ _Screenshot soon_
 
 **Cracked Sand**
 
-Aesthetic blocks that serve the purpose of soil for Wastelands. When exposed to sunlight, Cracked Sand can spread to dirt, sand and sandstone blocks (verification that this is correct?), causing a "spreading wasteland" effect. Cracked Sand will also cause tilled soil to dry to dirt. Plans are currently in place for future uses for Cracked Sand.
+The floor of the Wastelands. When exposed to sunlight, Cracked Sand can spread causing even healthy tilled soil or grass to dry out, first to bare dirt, then to sand, finally drying out to cracked sand. Nearby sandstone lose its etchings and then join the process of decay as well. Cracked sand can be hydrated with water on a crafting able to produce regular sand.
 
 _Screenshot soon_
 
@@ -23,15 +23,13 @@ _Screenshot soon_
 Custom flowers is actually a parent block containing many different child blocks using meta-data. These child blocks include (in order of damage value):
 
 * Autumn Shrub
-* Hydrangea
-* Orange Flowers
-* Purple Flowers
+* Hydrangea (craftable into light blue dye)
+* Orange Flowers (craftable into orange dye)
+* Purple Flowers (craftable into purple dye)
 * Tiny Cactus
 * Root
-* Toadstool
-* White Flowers
-
-All these blocks have the same code properties, so basically the only differences between them are their texture.
+* Toadstool (Two of these can substitute for one mushroom in the recipe for a bowl of soup)
+* White Flowers (craftable into light gray dye)
 
 _Screenshots for all custom flowers coming soon_
 
@@ -39,7 +37,7 @@ _Screenshots for all custom flowers coming soon_
 
 **Custom Saplings**
 
-Just like the saplings in vanilla Minecraft, these are dropped from the proper corresponding decaying leaves of ExtrabiomesXL's trees, and can be planted and grown using bonemeal. There are saplings for all the autumn trees, fir trees, redwood trees, and acacia trees.
+Just like the saplings in vanilla Minecraft, these are dropped from the proper corresponding decaying leaves of ExtrabiomesXL's trees, and can be planted and grown using bonemeal. There are saplings for all the autumn trees, fir trees, redwood trees, and acacia trees. Redwood trees and larger fir trees require four saplings in a 2x2 pattern, in the same manner as jungle tree saplings.
 
 _Screenshot soon_
 
@@ -47,7 +45,7 @@ _Screenshot soon_
 
 **Quicksand**
 
-Quicksand generates as deep pits in Mini Jungles (any others?). Walk on a quicksand block, and you will slowly sink. Make sure to dig your way out (there's no rising), or you will suffocate.
+Quicksand generates as deep pits in Mini Jungles. Walk on a quicksand block, and you will slowly sink. Make sure to dig your way out (there's no rising), or you will suffocate.
 
 _Screenshot soon_
 
@@ -55,8 +53,26 @@ _Screenshot soon_
 
 **Red Rock**
 
-Red Rock is an aesthetic block that serves as the soil for Mountain Ridge biomes. There are plans for valid uses for this block in the works.
+Red Rock is found exclusively in Mountain Ridge biomes. Mining this block drops Red cobblestone. Four of these blocks can be crafted into Red Rock Brick.
 
 _Screenshot soon_
+
+--------------------------------------------------------------------------------------------------------------
+
+**Red Cobblestone**
+
+Red Cobblestone is a red variant of the ubiquitous cobblestone. This block can be smelted to produce Red Rock. Soaking this block in three buckets of water yields four clay balls.
+
+_Screenshot soon_
+
+
+--------------------------------------------------------------------------------------------------------------
+
+**Red Rock Brick**
+
+Red Rock Brick is an aesthetic block that serves well as a decorative construction material. There are plans for valid uses for this block in the works.
+
+_Screenshot soon_
+
 
 --------------------------------------------------------------------------------------------------------------
