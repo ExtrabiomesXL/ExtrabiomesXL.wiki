@@ -9,6 +9,6 @@ This is a very much work-in-progress wiki that should hopefully (with the commun
 ## Mod Details
 * [Source code](https://github.com/ScottKillen/ExtrabiomesXL)
 * [Downloads](https://github.com/ScottKillen/ExtrabiomesXL/downloads)
-* [Issue Tracking System](https://github.com/ScottKillen/ExtrabiomesXL/downloads)
+* [Issue Tracking System](https://github.com/ScottKillen/ExtrabiomesXL/issues)
 * [Minecraft Forum Thread](http://www.minecraftforum.net/topic/1090288-)
 * [License](https://raw.github.com/ScottKillen/ExtrabiomesXL/master/MMPL-1.0.txt)
