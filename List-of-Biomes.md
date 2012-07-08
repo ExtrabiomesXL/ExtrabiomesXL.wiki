@@ -38,7 +38,7 @@ Exactly the same as the Jungles in vanilla Minecraft, just _really_ mountainous.
 
 Basic biome, average terrain, contains wolves, shares temperature value with the forest biome.
 
-_Screenshot soon_
+![Forested hills biome](http://i.imgur.com/bc0Azl.jpg)
 
 --------------------------------------------------------------------------------------------------------------
 
