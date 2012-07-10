@@ -47,6 +47,8 @@ _Screenshot soon_
 
 **Quicksand**
 
+![Quicksand](/ScottKillen/ExtrabiomesXL/raw/master/extrabiomes/artwork/wiki/quicksand.png)
+
 Quicksand generates as deep pits in Mini Jungles. Walk on a quicksand block, and you will slowly sink. Make sure to dig your way out (there's no rising), or you will suffocate.
 
 _Screenshot soon_
@@ -54,6 +56,8 @@ _Screenshot soon_
 --------------------------------------------------------------------------------------------------------------
 
 **Red Rock**
+
+![Red Rock](/ScottKillen/ExtrabiomesXL/raw/master/extrabiomes/artwork/wiki/redrock.png)
 
 Red Rock is found exclusively in Mountain Ridge biomes. Mining this block drops Red cobblestone. Four of these blocks can be crafted into Red Rock Brick.
 
@@ -63,6 +67,8 @@ _Screenshot soon_
 
 **Red Cobblestone**
 
+![Red Cobblestone](/ScottKillen/ExtrabiomesXL/raw/master/extrabiomes/artwork/wiki/redcobble.png)
+
 Red Cobblestone is a red variant of the ubiquitous cobblestone. This block can be smelted to produce Red Rock. Soaking this block in three buckets of water yields four clay balls.
 
 _Screenshot soon_
@@ -71,6 +77,8 @@ _Screenshot soon_
 --------------------------------------------------------------------------------------------------------------
 
 **Red Rock Brick**
+
+![Red Rock Brick](/ScottKillen/ExtrabiomesXL/raw/master/extrabiomes/artwork/wiki/redrockbrick.png)
 
 Red Rock Brick is an aesthetic block that serves well as a decorative construction material. There are plans for valid uses for this block in the works.
 
