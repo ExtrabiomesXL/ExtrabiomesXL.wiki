@@ -14,7 +14,7 @@ _Screenshot soon_
 
 ![Cracked Sand](/ScottKillen/ExtrabiomesXL/raw/master/extrabiomes/artwork/wiki/crackedsand.png)
 
-The floor of the Wastelands. When exposed to sunlight, Cracked Sand can spread causing even healthy tilled soil or grass to dry out, first to bare dirt, then to sand, finally drying out to cracked sand. Nearby sandstone lose its etchings and then join the process of decay as well. Cracked Sand can be hydrated with water on a crafting able to produce regular sand.
+The floor of the Wastelands. When exposed to sunlight, Cracked Sand can spread causing even healthy tilled soil or grass to dry out, first to bare dirt, then to sand, finally drying out to cracked sand. Nearby sandstone loses its etchings and then joins the process of decay as well. Cracked Sand can be hydrated with water on a crafting able to produce regular sand.
 
 --------------------------------------------------------------------------------------------------------------
 
