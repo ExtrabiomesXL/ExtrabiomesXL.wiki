@@ -14,9 +14,7 @@ _Screenshot soon_
 
 ![Cracked Sand](/ScottKillen/ExtrabiomesXL/raw/master/extrabiomes/artwork/wiki/crackedsand.png)
 
-The floor of the Wastelands. When exposed to sunlight, Cracked Sand can spread causing even healthy tilled soil or grass to dry out, first to bare dirt, then to sand, finally drying out to cracked sand. Nearby sandstone lose its etchings and then join the process of decay as well. Cracked sand can be hydrated with water on a crafting able to produce regular sand.
-
-_Screenshot soon_
+The floor of the Wastelands. When exposed to sunlight, Cracked Sand can spread causing even healthy tilled soil or grass to dry out, first to bare dirt, then to sand, finally drying out to cracked sand. Nearby sandstone lose its etchings and then join the process of decay as well. Cracked Sand can be hydrated with water on a crafting able to produce regular sand.
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -51,8 +49,6 @@ _Screenshot soon_
 
 Quicksand generates as deep pits in Mini Jungles. Walk on a quicksand block, and you will slowly sink. Make sure to dig your way out (there's no rising), or you will suffocate.
 
-_Screenshot soon_
-
 --------------------------------------------------------------------------------------------------------------
 
 **Red Rock**
@@ -60,8 +56,6 @@ _Screenshot soon_
 ![Red Rock](/ScottKillen/ExtrabiomesXL/raw/master/extrabiomes/artwork/wiki/redrock.png)
 
 Red Rock is found exclusively in Mountain Ridge biomes. Mining this block drops Red cobblestone. Four of these blocks can be crafted into Red Rock Brick.
-
-_Screenshot soon_
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -71,9 +65,6 @@ _Screenshot soon_
 
 Red Cobblestone is a red variant of the ubiquitous cobblestone. This block can be smelted to produce Red Rock. Soaking this block in three buckets of water yields four clay balls.
 
-_Screenshot soon_
-
-
 --------------------------------------------------------------------------------------------------------------
 
 **Red Rock Brick**
@@ -81,8 +72,6 @@ _Screenshot soon_
 ![Red Rock Brick](/ScottKillen/ExtrabiomesXL/raw/master/extrabiomes/artwork/wiki/redrockbrick.png)
 
 Red Rock Brick is an aesthetic block that serves well as a decorative construction material. There are plans for valid uses for this block in the works.
-
-_Screenshot soon_
 
 
 --------------------------------------------------------------------------------------------------------------
