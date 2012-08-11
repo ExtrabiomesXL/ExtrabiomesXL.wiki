@@ -54,7 +54,7 @@ _Screenshot soon_
 
 Arguably the most favoured biome in ExtrabiomesXL, massive mountainous region, ice blocks topped with snow blocks for soil, temperature value of 0.0F, no life whatsoever.
 
-_Screenshot soon_
+![Glacier biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Glacier.png)
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -62,7 +62,7 @@ _Screenshot soon_
 
 Tons of white and orange flowers, varied terrain, same temperature value as the forest biome, unintentional Sonic relation. :/
 
-_Screenshot soon_
+![Green Hills biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/GreenHills.png)
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -70,7 +70,7 @@ _Screenshot soon_
 
 Taller trees than the usual swamp trees, green grass, shared temperature value of the swamp biome, mushrooms, leaf piles, hydrangeas and cattails can be found in these biomes.
 
-_Screenshot soon_
+![Green Swamp biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/GreenSwamp.png)
 
 --------------------------------------------------------------------------------------------------------------
 
