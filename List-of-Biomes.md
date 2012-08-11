@@ -46,7 +46,7 @@ Basic biome, average terrain, contains wolves, shares temperature value with the
 
 Somewhat unique biome, scattered islands raised from the water (assuming I've done my job right), shares temperature value with the forest biome. WOLVES!
 
-_Screenshot soon_
+![Forested Island biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/ForestedIsland-1.png)
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -85,7 +85,7 @@ Flat barren terrain, snow blocks piled all over as soil, temperature value of 0.
 
 Advanced terrain code by TDWP_FTW, shared temperature value with the swamp biome.
 
-_Screenshot soon_
+![Marsh biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Marsh.png)
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -133,15 +133,15 @@ Mountainous version of the taiga biome, temperature value of the taiga biome, wo
 
 Designed to resemble the taiga biome of Minecraft beta 1.8, flat-ish terrain, shared temperature value with the Forest biome, WOLVES.
 
-![Pine Forest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/PineForest.png)
+![Pine Forest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/PineForest2.png)
 
 --------------------------------------------------------------------------------------------------------------
 
 **Rainforest**
 
-Quite mountainous at times, contains ferns, temperature value of 1.1F, one of my favourites.
+Quite mountainous at times, contains ferns, temperature value of 1.1F, one of my favorites.
 
-_Screenshot soon_
+![Rainforest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Rainforest.png)
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -149,7 +149,7 @@ _Screenshot soon_
 
 Terrain coded for smooth mountains, contains towering redwood trees, temperature value of 1.1F, looks amazing.
 
-![Redwood Forest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Redwood.png)
+![Redwood Forest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Redwood2.png)
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -157,7 +157,7 @@ Terrain coded for smooth mountains, contains towering redwood trees, temperature
 
 Almost the same as redwood forests, contains fir trees in addition to redwood, contains ferns, temperature value of 1.1F.
 
-![Lush Redwood biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/RedwoodLush.png)
+![Lush Redwood biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/LushRedwood.png)
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -197,7 +197,7 @@ Average terrain, shared temperature value of taiga hills, lots of mushrooms gene
 
 Modelled after Vancouver, massive fir trees everywhere, ferns, wolves, mushrooms, temperature value of 0.6F, slightly mountainous terrain.
 
-_Screenshot soon_
+![Temperate Rainforest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/TemperateRainforest.png)
 
 --------------------------------------------------------------------------------------------------------------
 
