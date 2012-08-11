@@ -77,8 +77,7 @@ Taller trees than the usual swamp trees, green grass, shared temperature value o
 **Ice Wasteland**
 
 Flat barren terrain, snow blocks piled all over as soil, temperature value of 0.1F, no life at all.
-
-_Screenshot soon_
+![Ice Wasteland biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/IceWasteland.png)
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -94,7 +93,7 @@ _Screenshot soon_
 
 Flat terrain, packed with tall grass and various flowers, so bloody green.
 
-_Screenshot soon_
+![Meadow biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Meadow.png)
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -102,7 +101,7 @@ _Screenshot soon_
 
 Mildly varied terrain, extremely lush, Ocelots and Chickens spawn here, keep watch for quicksand, greenish tint to the water, temperature value shared with the Jungle biome, basically really fun. :D
 
-_Screenshot soon_
+![Mini Jungle biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/MiniJungle.png)
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -110,7 +109,7 @@ _Screenshot soon_
 
 Mountainous terrain, contains tiny cacti, lifeless, temperature value of the desert hills biome, in general a really mountainous and more interesting desert.
 
-_Screenshot soon_
+![Mountainous Desert biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/MountainDesert.png)
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -118,7 +117,7 @@ _Screenshot soon_
 
 Mountainous area, red rock blocks for soil, bushy brown grass scattered about.
 
-_Screenshot soon_
+![Mountain Ridge biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/MountainRidge.png)
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -126,7 +125,7 @@ _Screenshot soon_
 
 Mountainous version of the taiga biome, temperature value of the taiga biome, wolves can be found here, nice and snowy.
 
-_Screenshot soon_
+![Mountain Taiga biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/MountainTaiga2.png)
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -134,7 +133,7 @@ _Screenshot soon_
 
 Designed to resemble the taiga biome of Minecraft beta 1.8, flat-ish terrain, shared temperature value with the Forest biome, WOLVES.
 
-_Screenshot soon_
+![Pine Forest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/PineForest.png)
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -150,7 +149,7 @@ _Screenshot soon_
 
 Terrain coded for smooth mountains, contains towering redwood trees, temperature value of 1.1F, looks amazing.
 
-_Screenshot soon_
+![Redwood Forest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Redwood.png)
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -158,7 +157,7 @@ _Screenshot soon_
 
 Almost the same as redwood forests, contains fir trees in addition to redwood, contains ferns, temperature value of 1.1F.
 
-_Screenshot soon_
+![Lush Redwood biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/RedwoodLush.png)
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -166,7 +165,7 @@ _Screenshot soon_
 
 Very flat biome, lots of tall grass, acacia trees generate here, temperature value of 2.0F.
 
-_Screenshot soon_
+![Savanna biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Savanna.png)
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -174,7 +173,7 @@ _Screenshot soon_
 
 Designed to resemble the shrublands of Minecraft beta 1.7.3-, somewhat flat terrain, temperature value of 0.4F, no trees.
 
-_Screenshot soon_
+![Shrubland biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Shrubland.png)
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -182,7 +181,7 @@ _Screenshot soon_
 
 First biome coded, mildly varied terrain, temperature value shared with the taiga hills biome, wolves can be found here, nice and snowy.
 
-_Screenshot soon_
+![Snow Forest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/SnowForest.png)
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -190,7 +189,7 @@ _Screenshot soon_
 
 Average terrain, shared temperature value of taiga hills, lots of mushrooms generate here, snow! :D
 
-_Screenshot soon_
+![Snowy Rainforest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/SnowyRainforest.png)
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -206,7 +205,7 @@ _Screenshot soon_
 
 Designed to resemble the tundra from Minecraft beta 1.7.3-, no foliage or animals whatsoever, temperature value of 0.0F, mostly flat terrain.
 
-_Screenshot soon_
+![Tundra biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Tundra.png)
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -214,7 +213,7 @@ _Screenshot soon_
 
 Dry hell, uses cracked sand blocks for soil to create a "spreading wasteland" effect, shares temperature value with the desert, dead grass scattered about, very flat terrain, brown murky water, no animals spawn here.
 
-_Screenshot soon_
+![Wasteland biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Wasteland.png)
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -222,6 +221,6 @@ _Screenshot soon_
 
 This biome is pretty nice, same temperature value as the forest biome, mostly flat terrain, wolves spawn here, nice and lush with grass and other ExtrabiomesXL foliage.
 
-_Screenshot soon_
+![Woodland biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Woodlands.png)
 
 --------------------------------------------------------------------------------------------------------------
