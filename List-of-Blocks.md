@@ -41,7 +41,7 @@ Custom flowers is actually a parent block containing many different child blocks
 ![Toadstool](http://img580.imageshack.us/img580/7939/20120818130622.png)
 
 *Tiny Cactus
-
+![Tiny Cactus](http://img717.imageshack.us/img717/2441/20120818143726.png)
 ------------------------------------------------------------------------------------------------------------
 
 **Custom Saplings**
