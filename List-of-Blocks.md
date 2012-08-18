@@ -28,9 +28,10 @@ Custom flowers is actually a parent block containing many different child blocks
 * Tiny Cactus
 * Root
 * Toadstool (Two of these can substitute for one mushroom in the recipe for a bowl of soup)
+![Toadstool](http://img13.imageshack.us/img13/5194/20120818115555.png)
+
 * White Flowers (craftable into light gray dye)
 
-_Screenshots for all custom flowers coming soon_
 
 --------------------------------------------------------------------------------------------------------------
 
