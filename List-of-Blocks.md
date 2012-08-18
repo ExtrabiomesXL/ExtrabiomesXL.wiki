@@ -1,11 +1,8 @@
 Here's a list of blocks added by ExtraBiomesXL. Remember, you can always disable any of these blocks if you don't want them through the config.
 
 ------------------------------------------------------------------------------------------------------------
-
 **Cattail**
-
 Naturally generates by bodies of water in the Green Swamp biome, can be placed in any biome, next to a water block, once harvested. Cattail's will probably get some new uses in future updates. At the moment, they're purely aesthetic.
-
 ![Cattail](http://img211.imageshack.us/img211/8366/20120818100351.png)
 ------------------------------------------------------------------------------------------------------------
 
