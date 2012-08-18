@@ -39,7 +39,7 @@ Custom flowers is actually a parent block containing many different child blocks
 * Tiny Cactus
 
 * Root
-
+![Root](http://img814.imageshack.us/img814/1975/20120818120539.png)
 
 * Toadstool (Two of these can substitute for one mushroom in the recipe for a bowl of soup)
 ![Toadstool](http://img580.imageshack.us/img580/7939/20120818130622.png)
@@ -53,7 +53,8 @@ Custom flowers is actually a parent block containing many different child blocks
 
 Just like the saplings in vanilla Minecraft, these are dropped from the proper corresponding decaying leaves of ExtrabiomesXL's trees, and can be planted and grown using bonemeal. There are saplings for all the autumn trees, fir trees, redwood trees, and acacia trees. Redwood trees and larger fir trees require four saplings in a 2x2 pattern, in the same manner as jungle tree saplings.
 
-_Screenshot soon_
+*Autumn Saplings - from left to right: Orange, Yellow, Purple, Brown
+![Autumn Saplings](http://img405.imageshack.us/img405/9813/20120818122534.png)
 
 --------------------------------------------------------------------------------------------------------------
 
