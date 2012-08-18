@@ -58,6 +58,7 @@ Just like the saplings in vanilla Minecraft, these are dropped from the proper c
 ![Quicksand](/ScottKillen/ExtrabiomesXL/raw/master/extrabiomes/artwork/wiki/quicksand.png)
 
 Quicksand generates as deep pits in Mini Jungles. Walk on a quicksand block, and you will slowly sink. Make sure to dig your way out (there's no rising), or you will suffocate.
+
 ![Quicksand](http://img846.imageshack.us/img846/4427/20120818152124.png)
 
 
