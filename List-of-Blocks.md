@@ -14,7 +14,7 @@ Naturally generates by bodies of water in the Green Swamp biome, can be placed i
 
 The floor of the Wastelands. When exposed to sunlight, Cracked Sand can spread causing even healthy tilled soil or grass to dry out, first to bare dirt, then to sand, finally drying out to cracked sand. Nearby sandstone loses its etchings and then joins the process of decay as well. Cracked Sand can be hydrated with water on a crafting able to produce regular sand.
 
---------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------
 
 **Custom Flowers**
 
@@ -52,7 +52,7 @@ Just like the saplings in vanilla Minecraft, these are dropped from the proper c
 *Autumn Saplings - from left to right: Orange, Yellow, Purple, Brown
 ![Autumn Saplings](http://img405.imageshack.us/img405/9813/20120818122534.png)
 
---------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
 
 **Quicksand**
 
@@ -62,9 +62,7 @@ Quicksand generates as deep pits in Mini Jungles. Walk on a quicksand block, and
 
 *Quicksand
 ![Quicksand](http://img255.imageshack.us/img255/484/20120818152832.png)
-
-
---------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------
 
 **Red Rock**
 
