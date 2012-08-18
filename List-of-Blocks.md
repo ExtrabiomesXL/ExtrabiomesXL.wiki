@@ -4,6 +4,7 @@ Here's a list of blocks added by ExtraBiomesXL. Remember, you can always disable
 **Cattail**
 Naturally generates by bodies of water in the Green Swamp biome, can be placed in any biome, next to a water block, once harvested. Cattail's will probably get some new uses in future updates. At the moment, they're purely aesthetic.
 
+*Cattail
 ![Cattail](http://img211.imageshack.us/img211/8366/20120818100351.png)
 ------------------------------------------------------------------------------------------------------------
 
@@ -59,6 +60,7 @@ Just like the saplings in vanilla Minecraft, these are dropped from the proper c
 
 Quicksand generates as deep pits in Mini Jungles. Walk on a quicksand block, and you will slowly sink. Make sure to dig your way out (there's no rising), or you will suffocate.
 
+*Quicksand
 ![Quicksand](http://img846.imageshack.us/img846/4427/20120818152124.png)
 
 
