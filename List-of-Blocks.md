@@ -22,15 +22,29 @@ The floor of the Wastelands. When exposed to sunlight, Cracked Sand can spread c
 Custom flowers is actually a parent block containing many different child blocks using meta-data. These child blocks include (in order of damage value):
 
 * Autumn Shrub
+![Autumn Shrub](http://img213.imageshack.us/img213/4346/20120818130708.png)
+
 * Hydrangea (craftable into light blue dye)
+![Hydrangea](http://img39.imageshack.us/img39/5933/20120818115823.png)
+
 * Orange Flowers (craftable into orange dye)
+![Orange Flowers](http://img221.imageshack.us/img221/3432/20120818120140.png)
+
 * Purple Flowers (craftable into purple dye)
+![Purple Flowers](http://img401.imageshack.us/img401/383/20120818121100.png)
+
+* White Flowers (craftable into light gray dye)
+![White Flowers](http://img28.imageshack.us/img28/1864/20120818120217.png)
+
 * Tiny Cactus
+
 * Root
+
+
 * Toadstool (Two of these can substitute for one mushroom in the recipe for a bowl of soup)
 ![Toadstool](http://img580.imageshack.us/img580/7939/20120818130622.png)
 
-* White Flowers (craftable into light gray dye)
+
 
 
 --------------------------------------------------------------------------------------------------------------
