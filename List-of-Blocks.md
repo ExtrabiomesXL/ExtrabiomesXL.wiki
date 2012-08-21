@@ -20,7 +20,7 @@ The floor of the Wastelands. When exposed to sunlight, Cracked Sand can spread c
 
 Custom flowers is actually a parent block containing many different child blocks using meta-data. These child blocks include (in order of damage value):
 
-* Autumn Shrub<br />![Autumn Shrub](http://img213.imageshack.us/img213/4346/20120818130708.png)
+* Autumn Shrub - found in the Autumn Biome<br />![Autumn Shrub](http://img213.imageshack.us/img213/4346/20120818130708.png)
 
 * Hydrangea (craftable into light blue dye)<br />![Hydrangea](http://img39.imageshack.us/img39/5933/20120818115823.png)
 
