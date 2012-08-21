@@ -32,9 +32,9 @@ Custom flowers is actually a parent block containing many different child blocks
 
 * Root - Found in the Green Swamp and Green Hills Biomes. <br />![Root](http://img814.imageshack.us/img814/1975/20120818120539.png)
 
-* Toadstool - Found in the Autumn Forest Biome and the Temperate Forest Biomes.(Two of these can substitute for one mushroom in the recipe for a bowl of soup)<br />![Toadstool](http://img580.imageshack.us/img580/7939/20120818130622.png)
+* Toadstool - Found in the Autumn Forest Biome, Green Swamp and the Temperate Rain Forest Biomes.(Two of these can substitute for one mushroom in the recipe for a bowl of soup)<br />![Toadstool](http://img580.imageshack.us/img580/7939/20120818130622.png)
 
-* Tiny Cactus - Found in the Red Rocks Biome. <br />![Tiny Cactus](http://img717.imageshack.us/img717/2441/20120818143726.png)
+* Tiny Cactus - Found in the Mountain Ridge Biome. <br />![Tiny Cactus](http://img717.imageshack.us/img717/2441/20120818143726.png)
 
 ------------------------------------------------------------------------------------------------------------
 
