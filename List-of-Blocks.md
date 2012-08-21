@@ -57,7 +57,7 @@ Quicksand generates as deep pits in Mini Jungles. Walk on a quicksand block, and
 
 **Red Rock**
 
-![Red Rock](/ScottKillen/ExtrabiomesXL/raw/master/extrabiomes/artwork/wiki/redrock.png)
+![Red Rock](/ExtrabiomesXL/ExtrabiomesXL/raw/master/extrabiomes/artwork/wiki/redrock.png)
 
 Red Rock is found exclusively in Mountain Ridge biomes. Mining this block drops Red cobblestone. Four of these blocks can be crafted into Red Rock Brick.
 
