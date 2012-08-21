@@ -26,13 +26,13 @@ Custom flowers is actually a parent block containing many different child blocks
 
 * Orange Flowers (craftable into orange dye) - Found in the Green Hills Biome. <br />![Orange Flowers](http://img221.imageshack.us/img221/3432/20120818120140.png)
 
-* Purple Flowers (craftable into purple dye) - Found in the Savanna Biome.<br />![Purple Flowers](http://img401.imageshack.us/img401/383/20120818121100.png)
+* Purple Flowers (craftable into purple dye) - Found in the Savanna and Forested Hills Biomes.<br />![Purple Flowers](http://img401.imageshack.us/img401/383/20120818121100.png)
 
 * White Flowers (craftable into light gray dye) - Found in the Green Hills Biome<br />![White Flowers](http://img28.imageshack.us/img28/1864/20120818120217.png)
 
 * Root - Found in the Green Swamp and Green Hills Biomes. <br />![Root](http://img814.imageshack.us/img814/1975/20120818120539.png)
 
-* Toadstool - Found in the Autumn Forest Biome, Green Swamp and the Temperate Rain Forest Biomes.(Two of these can substitute for one mushroom in the recipe for a bowl of soup)<br />![Toadstool](http://img580.imageshack.us/img580/7939/20120818130622.png)
+* Toadstool - Found in the Autumn Forest Biome, Green Swamp,Temperate Rainforest and Tundra Biomes.(Two of these can substitute for one mushroom in the recipe for a bowl of soup)<br />![Toadstool](http://img580.imageshack.us/img580/7939/20120818130622.png)
 
 * Tiny Cactus - Found in the Mountain Ridge Biome. <br />![Tiny Cactus](http://img717.imageshack.us/img717/2441/20120818143726.png)
 
