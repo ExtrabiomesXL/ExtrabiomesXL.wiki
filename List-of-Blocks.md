@@ -20,21 +20,21 @@ The floor of the Wastelands. When exposed to sunlight, Cracked Sand can spread c
 
 Custom flowers is actually a parent block containing many different child blocks using meta-data. These child blocks include (in order of damage value):
 
-* Autumn Shrub - found in the Autumn Biome<br />![Autumn Shrub](http://img213.imageshack.us/img213/4346/20120818130708.png)
+* Autumn Shrub - found in the Autumn Forest Biome.<br />![Autumn Shrub](http://img213.imageshack.us/img213/4346/20120818130708.png)
 
-* Hydrangea (craftable into light blue dye)<br />![Hydrangea](http://img39.imageshack.us/img39/5933/20120818115823.png)
+* Hydrangea (craftable into light blue dye) - Found in the Green Swamp Biome. <br />![Hydrangea](http://img39.imageshack.us/img39/5933/20120818115823.png)
 
-* Orange Flowers (craftable into orange dye)<br />![Orange Flowers](http://img221.imageshack.us/img221/3432/20120818120140.png)
+* Orange Flowers (craftable into orange dye) - Found in the Green Hills Biome. <br />![Orange Flowers](http://img221.imageshack.us/img221/3432/20120818120140.png)
 
-* Purple Flowers (craftable into purple dye)<br />![Purple Flowers](http://img401.imageshack.us/img401/383/20120818121100.png)
+* Purple Flowers (craftable into purple dye) - Found in the Savanna Biome.<br />![Purple Flowers](http://img401.imageshack.us/img401/383/20120818121100.png)
 
-* White Flowers (craftable into light gray dye)<br />![White Flowers](http://img28.imageshack.us/img28/1864/20120818120217.png)
+* White Flowers (craftable into light gray dye) - Found in the Green Hills Biome<br />![White Flowers](http://img28.imageshack.us/img28/1864/20120818120217.png)
 
-* Root<br />![Root](http://img814.imageshack.us/img814/1975/20120818120539.png)
+* Root - Found in the Green Swamp and Green Hills Biomes. <br />![Root](http://img814.imageshack.us/img814/1975/20120818120539.png)
 
-* Toadstool (Two of these can substitute for one mushroom in the recipe for a bowl of soup)<br />![Toadstool](http://img580.imageshack.us/img580/7939/20120818130622.png)
+* Toadstool - Found in the Autumn Forest Biome and the Temperate Forest Biomes.(Two of these can substitute for one mushroom in the recipe for a bowl of soup)<br />![Toadstool](http://img580.imageshack.us/img580/7939/20120818130622.png)
 
-* Tiny Cactus<br />![Tiny Cactus](http://img717.imageshack.us/img717/2441/20120818143726.png)
+* Tiny Cactus - Found in the Red Rocks Biome. <br />![Tiny Cactus](http://img717.imageshack.us/img717/2441/20120818143726.png)
 
 ------------------------------------------------------------------------------------------------------------
 
