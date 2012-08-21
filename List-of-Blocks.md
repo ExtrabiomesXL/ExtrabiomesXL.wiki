@@ -10,7 +10,7 @@ Naturally generates by bodies of water in the Green Swamp biome, can be placed i
 
 **Cracked Sand**
 
-![Cracked Sand](/ScottKillen/ExtrabiomesXL/raw/master/extrabiomes/artwork/wiki/crackedsand.png "Cracked Sand")
+![Cracked Sand](/ExtrabiomesXL/ExtrabiomesXL/raw/master/extrabiomes/artwork/wiki/crackedsand.png "Cracked Sand")
 
 The floor of the Wastelands. When exposed to sunlight, Cracked Sand can spread causing even healthy tilled soil or grass to dry out, first to bare dirt, then to sand, finally drying out to cracked sand. Nearby sandstone loses its etchings and then joins the process of decay as well. Cracked Sand can be hydrated with water on a crafting able to produce regular sand.
 
@@ -48,7 +48,7 @@ Just like the saplings in vanilla Minecraft, these are dropped from the proper c
 
 **Quicksand**
 
-![Quicksand](/ScottKillen/ExtrabiomesXL/raw/master/extrabiomes/artwork/wiki/quicksand.png)
+![Quicksand](/ExtrabiomesXL/ExtrabiomesXL/raw/master/extrabiomes/artwork/wiki/quicksand.png)
 
 Quicksand generates as deep pits in Mini Jungles. Walk on a quicksand block, and you will slowly sink. Make sure to dig your way out (there's no rising), or you will suffocate.
 
@@ -65,7 +65,7 @@ Red Rock is found exclusively in Mountain Ridge biomes. Mining this block drops 
 
 **Red Cobblestone**
 
-![Red Cobblestone](/ScottKillen/ExtrabiomesXL/raw/master/extrabiomes/artwork/wiki/redcobble.png)
+![Red Cobblestone](/ExtrabiomesXL/ExtrabiomesXL/raw/master/extrabiomes/artwork/wiki/redcobble.png)
 
 Red Cobblestone is a red variant of the ubiquitous cobblestone. This block can be smelted to produce Red Rock. Soaking this block in three buckets of water yields four clay balls.
 
@@ -73,7 +73,7 @@ Red Cobblestone is a red variant of the ubiquitous cobblestone. This block can b
 
 **Red Rock Brick**
 
-![Red Rock Brick](/ScottKillen/ExtrabiomesXL/raw/master/extrabiomes/artwork/wiki/redrockbrick.png)
+![Red Rock Brick](/ExtrabiomesXL/ExtrabiomesXL/raw/master/extrabiomes/artwork/wiki/redrockbrick.png)
 
 Red Rock Brick is an aesthetic block that serves well as a decorative construction material. There are plans for valid uses for this block in the works.
 
