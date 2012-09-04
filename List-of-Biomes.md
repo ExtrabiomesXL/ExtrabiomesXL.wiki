@@ -1,226 +1,167 @@
-Here's a comprehensive list of the 28 biomes ExtrabiomesXL adds to Minecraft in alphabetical order. Very much WIP.
-
---------------------------------------------------------------------------------------------------------------
-
+Here's a comprehensive list of the 28 biomes ExtrabiomesXL adds to Minecraft in alphabetical order.
+***
 **Alpine**
 
-Mountainous rocky regions, scattered fir trees and a temperature value of -0.1F. Extremely snowy.
+Cold and dry mountainous rocky region, scattered fir trees. Extremely snowy.
 
 ![Alpine biome](http://i.imgur.com/be2FYl.jpg)
-
---------------------------------------------------------------------------------------------------------------
-
+***
 **Autumn Woods**
 
-Mostly flat terrain with some mountains of varying height, exclusive brown, orange, purple and yellow trees of small and large sizes and a temperature value of vanilla Minecraft's forest. You can find mushrooms and wolves scattered about. :D
+Mostly flat terrain with some mountains of varying height, exclusive brown, orange, purple and yellow trees of small and large sizes. Climate is the same as that of Minecraft's forest. Mushrooms and wolves are scattered about.
 
 ![Autumn Woods biome](http://i.imgur.com/0mfVcl.jpg)
-
---------------------------------------------------------------------------------------------------------------
-
+***
 **Birch Forest**
 
-Flat for the most part, with some occasional hills, only Birch Trees will generate and a temperature value  of 0.7F.
+Temperate, moderately humid flat areas, with occasional hills. Birch trees thrive.
 
 ![Birch Forest biome](http://i.imgur.com/h03Jql.jpg)
-
---------------------------------------------------------------------------------------------------------------
-
+***
 **Extreme Jungle**
 
-Exactly the same as the Jungles in vanilla Minecraft, just _really_ mountainous.
+Minecraft's jungle in the mountains.
 
 ![Extreme Jungle biome](http://i.imgur.com/PKN1dl.jpg)
-
---------------------------------------------------------------------------------------------------------------
-
+***
 **Forested Hills**
 
-Basic biome, average terrain, contains wolves, shares temperature value with the forest biome.
+Hilly forests. Wolves love it.
 
 ![Forested hills biome](http://i.imgur.com/bc0Azl.jpg)
-
---------------------------------------------------------------------------------------------------------------
-
+***
 **Forested Island**
 
-Somewhat unique biome, scattered islands raised from the water (assuming I've done my job right), shares temperature value with the forest biome. WOLVES!
+Scattered forested islands. Wolves enjoy the swimming.
 
 ![Forested Island biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/ForestedIsland-1.png)
-
---------------------------------------------------------------------------------------------------------------
-
+***
 **Glacier**
 
-Arguably the most favoured biome in ExtrabiomesXL, massive mountainous region, ice blocks topped with snow blocks for soil, temperature value of 0.0F, no life whatsoever.
+Lifeless massive ice mountains.
 
 ![Glacier biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Glacier.png)
-
---------------------------------------------------------------------------------------------------------------
-
+***
 **Green Hills**
 
-Tons of white and orange flowers, varied terrain, same temperature value as the forest biome, unintentional Sonic relation. :/
+Green highlands. White and orange flowers thrive.
 
 ![Green Hills biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/GreenHills.png)
+***
+**Green Swamplands**
 
---------------------------------------------------------------------------------------------------------------
-
-**Green Swamp**
-
-Taller trees than the usual swamp trees, green grass, shared temperature value of the swamp biome, mushrooms, leaf piles, hydrangeas and cattails can be found in these biomes.
+Taller greener swamps. Leaves pile up creating the perfect environment for mushrooms, hydrangeas and cattails.
 
 ![Green Swamp biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/GreenSwamp.png)
-
---------------------------------------------------------------------------------------------------------------
-
+***
 **Ice Wasteland**
 
-Flat barren terrain, snow blocks piled all over as soil, temperature value of 0.1F, no life at all.
+Flat barren snow fields. Used by Irvin Kershner in 1979 to film the Battle of Hoth.
 ![Ice Wasteland biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/IceWasteland.png)
-
---------------------------------------------------------------------------------------------------------------
-
+***
 **Marsh**
 
-Advanced terrain code by TDWP_FTW, shared temperature value with the swamp biome.
+Deep grassy wetlands.
 
 ![Marsh biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Marsh.png)
-
---------------------------------------------------------------------------------------------------------------
-
+***
 **Meadow**
 
-Flat terrain, packed with tall grass and various flowers, so bloody green.
+Flat green terrain, packed with tall grass and various flowers.
 
 ![Meadow biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Meadow.png)
-
---------------------------------------------------------------------------------------------------------------
-
+***
 **Mini Jungle**
 
-Mildly varied terrain, extremely lush, Ocelots and Chickens spawn here, keep watch for quicksand, greenish tint to the water, temperature value shared with the Jungle biome, basically really fun. :D
+Mildly varied lush terrain. Ocelots and Chickens abound. Quicksand makes travel at night perilous.
 
 ![Mini Jungle biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/MiniJungle.png)
-
---------------------------------------------------------------------------------------------------------------
-
+***
 **Mountain Desert**
 
-Mountainous terrain, contains tiny cacti, lifeless, temperature value of the desert hills biome, in general a really mountainous and more interesting desert.
+Lifeless desert hghlands.
 
 ![Mountainous Desert biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/MountainDesert.png)
-
---------------------------------------------------------------------------------------------------------------
-
+***
 **Mountain Ridge**
 
-Mountainous area, red rock blocks for soil, bushy brown grass scattered about.
+Mountainous red badlands.
 
 ![Mountain Ridge biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/MountainRidge.png)
-
---------------------------------------------------------------------------------------------------------------
-
+***
 **Mountain Taiga**
 
-Mountainous version of the taiga biome, temperature value of the taiga biome, wolves can be found here, nice and snowy.
-
+Minecraft's taiga in the mountains.
 ![Mountain Taiga biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/MountainTaiga2.png)
-
---------------------------------------------------------------------------------------------------------------
-
+***
 **Pine Forest**
 
-Designed to resemble the taiga biome of Minecraft beta 1.8, flat-ish terrain, shared temperature value with the Forest biome, WOLVES.
+Designed to resemble the taiga biome of Minecraft beta 1.8.
 
 ![Pine Forest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/PineForest2.png)
-
---------------------------------------------------------------------------------------------------------------
-
+***
 **Rainforest**
 
-Quite mountainous at times, contains ferns, temperature value of 1.1F, one of my favorites.
+Mountainous warm humid forests.
 
 ![Rainforest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Rainforest.png)
-
---------------------------------------------------------------------------------------------------------------
-
+***
 **Redwood Forest**
 
-Terrain coded for smooth mountains, contains towering redwood trees, temperature value of 1.1F, looks amazing.
+Smooth mountains featuring towering redwood trees.
 
 ![Redwood Forest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Redwood2.png)
-
---------------------------------------------------------------------------------------------------------------
-
+***
 **Redwood Lush**
 
-Almost the same as redwood forests, contains fir trees in addition to redwood, contains ferns, temperature value of 1.1F.
+Warm, humdid, green redwood forests.
 
 ![Lush Redwood biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/LushRedwood.png)
-
---------------------------------------------------------------------------------------------------------------
-
+***
 **Savanna**
 
-Very flat biome, lots of tall grass, acacia trees generate here, temperature value of 2.0F.
+Very flat grassy desert. Acacia trees dot the landscape.
 
 ![Savanna biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Savanna.png)
-
---------------------------------------------------------------------------------------------------------------
-
+***
 **Shrubland**
 
-Designed to resemble the shrublands of Minecraft beta 1.7.3-, somewhat flat terrain, temperature value of 0.4F, no trees.
+Flatish green terrain with the occasional bush.
 
 ![Shrubland biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Shrubland.png)
-
---------------------------------------------------------------------------------------------------------------
-
+***
 **Snow Forest**
 
-First biome coded, mildly varied terrain, temperature value shared with the taiga hills biome, wolves can be found here, nice and snowy.
+Cold snowy forests.
 
 ![Snow Forest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/SnowForest.png)
-
---------------------------------------------------------------------------------------------------------------
-
+***
 **Snowy Rainforest**
 
-Average terrain, shared temperature value of taiga hills, lots of mushrooms generate here, snow! :D
+Cold, yet lush, forests.
 
 ![Snowy Rainforest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/SnowyRainforest.png)
-
---------------------------------------------------------------------------------------------------------------
-
+***
 **Temperate Rainforest**
 
-Modelled after Vancouver, massive fir trees everywhere, ferns, wolves, mushrooms, temperature value of 0.6F, slightly mountainous terrain.
+Modelled after Vancouver, massive fir trees everywhere.
 
 ![Temperate Rainforest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/TemperateRainforest.png)
-
---------------------------------------------------------------------------------------------------------------
-
+***
 **Tundra**
 
-Designed to resemble the tundra from Minecraft beta 1.7.3-, no foliage or animals whatsoever, temperature value of 0.0F, mostly flat terrain.
+Designed to resemble the tundra from Minecraft beta 1.7.3-, no foliage or animals whatsoever.
 
 ![Tundra biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Tundra.png)
-
---------------------------------------------------------------------------------------------------------------
-
+***
 **Wasteland**
 
-Dry hell, uses cracked sand blocks for soil to create a "spreading wasteland" effect, shares temperature value with the desert, dead grass scattered about, very flat terrain, brown murky water, no animals spawn here.
+Dry blighted land covered in dry cracked sand with brown murky water.
 
 ![Wasteland biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Wasteland.png)
-
---------------------------------------------------------------------------------------------------------------
-
+***
 **Woodlands**
 
-This biome is pretty nice, same temperature value as the forest biome, mostly flat terrain, wolves spawn here, nice and lush with grass and other ExtrabiomesXL foliage.
+Nice peaceful forests.
 
 ![Woodland biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Woodlands.png)
-
---------------------------------------------------------------------------------------------------------------
