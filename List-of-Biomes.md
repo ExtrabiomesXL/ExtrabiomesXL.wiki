@@ -92,6 +92,7 @@ Mountainous red badlands.
 **Mountain Taiga**
 
 Minecraft's taiga in the mountains.
+
 ![Mountain Taiga biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/MountainTaiga2.png)
 ***
 **Pine Forest**
