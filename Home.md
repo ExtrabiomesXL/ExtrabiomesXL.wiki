@@ -1,7 +1,5 @@
 _Welcome to the ExtrabiomesXL wiki!_
 
-This is a very much work-in-progress wiki that should hopefully (with the community's assistance) cover most of ExtrabiomesXL.
-
 ## Game Play information
 * [List of biomes](/ExtrabiomesXL/ExtrabiomesXL/wiki/List-of-Biomes)
 * [List of blocks](/ExtrabiomesXL/ExtrabiomesXL/wiki/List-of-Blocks)
