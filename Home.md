@@ -7,6 +7,7 @@ This is a very much work-in-progress wiki that should hopefully (with the commun
 * [List of blocks](/ExtrabiomesXL/ExtrabiomesXL/wiki/List-of-Blocks)
 
 ## Mod Details
+* [Change log](/ExtrabiomesXL/wiki/Change-Log)
 * [Source code](../ExtrabiomesXL)
 * [Downloads](../ExtrabiomesXL/downloads)
 * [Issue Tracking System](../ExtrabiomesXL/issues)
