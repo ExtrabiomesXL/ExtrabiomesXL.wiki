@@ -10,11 +10,23 @@ Use these banners in your forum signature to support the mod!
 
 ![ExtrabiomesXL](http://i1087.photobucket.com/albums/j478/GigaTomboy/MCFSIGGY/Untitled-1.jpg)
 
+***
+
+### By GigaTomboy
+
     [url="http://www.minecraftforum.net/topic/1090288-"][img]http://i1087.photobucket.com/albums/j478/GigaTomboy/MCFSIGGY/Untitled-1.jpg[/img][/url]
+
+***
+
+### By Chris_The_Mushroom
 
 ![ExtrabiomesXL](http://i1223.photobucket.com/albums/dd507/Chris_The_Mushroom/2012-05-09_162457.png)
 
     [url="http://www.minecraftforum.net/topic/1090288-"][img]http://i1223.photobucket.com/albums/dd507/Chris_The_Mushroom/2012-05-09_162457.png[/img][/url]
+
+***
+
+### By JennyLeeP
 
 ![ExtrabiomesXL](http://pwebg.com/Minecraft/EBXL/fireEBXLBanner.png)
 
