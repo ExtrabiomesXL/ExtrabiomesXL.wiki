@@ -16,7 +16,11 @@ Use these banners in your forum signature to support the mod!
 
     [url="http://www.minecraftforum.net/topic/1090288-"][img]http://i1223.photobucket.com/albums/dd507/Chris_The_Mushroom/2012-05-09_162457.png[/img][/url]
 
+![ExtrabiomesXL](http://pwebg.com/Minecraft/EBXL/fireEBXLBanner.png)
+
     [url="http://www.minecraftforum.net/topic/1090288-"][img]http://pwebg.com/Minecraft/EBXL/fireEBXLBanner.png[/img][/url]
+
+![ExtrabiomesXL](http://pwebg.com/Minecraft/EBXL/iceEBXLBanner.png)
 
     [url="http://www.minecraftforum.net/topic/1090288-"][img]http://pwebg.com/Minecraft/EBXL/iceEBXLBanner.png[/img][/url]
 
