@@ -1,0 +1,1 @@
+For biome screenshots, see the Biomes page.
