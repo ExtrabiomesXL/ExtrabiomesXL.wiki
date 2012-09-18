@@ -3,7 +3,10 @@ _Welcome to the ExtrabiomesXL wiki!_
 ## Game Play information
 * [List of biomes](/ExtrabiomesXL/ExtrabiomesXL/wiki/List-of-Biomes)
 * [List of blocks](/ExtrabiomesXL/ExtrabiomesXL/wiki/List-of-Blocks)
+
+## Community
 * [Screenshots](/ExtrabiomesXL/ExtrabiomesXL/wiki/Screenshots)
+* [Forum Signature Banners](/ExtrabiomesXL/ExtrabiomesXL/wiki/Signature-Banners)
 
 ## Mod Details
 * [Change log](/ExtrabiomesXL/wiki/Change-Log)
