@@ -11,7 +11,7 @@ _Welcome to the ExtrabiomesXL wiki!_
 * [Frequently Asked Questions](/ExtrabiomesXL/ExtrabiomesXL/wiki/Frequently-Asked-Questions)
 
 ## Mod Details
-* [Change log](/ExtrabiomesXL/wiki/Change-Log)
+* [Change log](/ExtrabiomesXL/ExtrabiomesXL/wiki/Change-Log)
 * [Source code](../ExtrabiomesXL)
 * [Downloads](../ExtrabiomesXL/downloads)
 * [Issue Tracking System](../ExtrabiomesXL/issues)
