@@ -5,6 +5,7 @@ _Welcome to the ExtrabiomesXL wiki!_
 * [List of blocks](/ExtrabiomesXL/ExtrabiomesXL/wiki/List-of-Blocks)
 
 ## Community
+* [Texture Pack Support](/ExtrabiomesXL/ExtrabiomesXL/wiki/Texture-Pack-Support)
 * [Screenshots](/ExtrabiomesXL/ExtrabiomesXL/wiki/Screenshots)
 * [Forum Signature Banners](/ExtrabiomesXL/ExtrabiomesXL/wiki/Signature-Banners)
 * [Frequently Asked Questions](/ExtrabiomesXL/ExtrabiomesXL/wiki/Frequently-Asked-Questions)
