@@ -1,5 +1,9 @@
 Use these banners in your forum signature to support the mod!
 
+***
+
+### By MisterFiber
+
 ![ExtrabiomesXL](http://i.imgur.com/v1yK9.png)
 
     [url="http://www.minecraftforum.net/topic/1090288-"][img]http://i.imgur.com/v1yK9.png[/img][/url]
@@ -8,11 +12,11 @@ Use these banners in your forum signature to support the mod!
 
     [url="http://www.minecraftforum.net/topic/1090288-"][img]http://i.imgur.com/rp1d4.png[/img][/url]
 
-![ExtrabiomesXL](http://i1087.photobucket.com/albums/j478/GigaTomboy/MCFSIGGY/Untitled-1.jpg)
-
 ***
 
 ### By GigaTomboy
+
+![ExtrabiomesXL](http://i1087.photobucket.com/albums/j478/GigaTomboy/MCFSIGGY/Untitled-1.jpg)
 
     [url="http://www.minecraftforum.net/topic/1090288-"][img]http://i1087.photobucket.com/albums/j478/GigaTomboy/MCFSIGGY/Untitled-1.jpg[/img][/url]
 
