@@ -1,3 +1,13 @@
+3.0.0
+-----
+ - Updated code to Minecraft 1.3.2
+ - Converted from modLoader architecture to FML architecture
+ - Made several architectural changes in anticipation of growth in certain areas of the mod
+ - Simplified the API to remove all of the stuff that no one ever uses
+ - Temporarily removed all mod integration except Buildcraft oil generation
+ - Simplified code base and removed unused code
+ - Merge separate SSP and SMP mods into one universal mod.
+
 2.2.7
 -----
  - Fixed autumn saplings to be more forestry friendly by restricting them
