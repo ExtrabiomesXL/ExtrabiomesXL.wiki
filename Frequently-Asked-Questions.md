@@ -1,6 +1,7 @@
 ### [What can I do with the mod under the license?](#licenserights)
 ### [How do I enable classic (no custom blocks) mode?](#classicmode)
 ### [How do I control the growth of cracked sand?](#crackedsand)
+### [How do I control where villages spawn?](#villagespawn)
 ### [How do I properly install Minecraft Forge?](#forgeinstall)
 
 <a name="licenserights"></a>
@@ -18,6 +19,12 @@ You can disable custom blocks by setting their ids to 0 in the config file. The 
 Change settings in 'general' section of the config file (.minecraft/config/extrabiomes/extrabiomes.cfg). The settings are:
 * _crackedsand.growth.enable_: Set this to true or false to tell cracked sand whether it should grow or not. This setting determines whether cracked sand is awake.
 * _crackedsand.growthoutsidewasteland.allow_: If cracked sand growth is enabled above, this is set to true or false to control whether cracked sand may grow outside of a wasteland biome. This setting allows you to have growing cracked sand, without it having the potential to take over your world.
+
+<a name="villagespawn"></a>
+## How do I control where villages spawn?
+Change settings in 'general' section of the config file (.minecraft/config/extrabiomes/extrabiomes.cfg). The settings are:
+* 'biome'_.allowvillages_: Set this to true or false to let Minecraft know that it is alright to build villages in the specified biome. These settings give Minecraft building permits for custom biomes.
+* _vanilla._'biome'_.allowvillages_: This is the same as above, only for the biomes that come with the game. These settings give Minecraft permits to build on Mojang property.
 
 <a name="forgeinstall"></a>
 ## How do I properly install Minecraft Forge?
