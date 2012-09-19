@@ -15,7 +15,7 @@ You can disable custom blocks by setting their ids to 0 in the config file. The 
 
 <a name="crackedsand"></a>
 ## How do I control the growth of cracked sand?
-Change settings in the config file (.minecraft/config/extrabiomes/extrabiomes.cfg). The settings are:
+Change settings in 'general' section of the config file (.minecraft/config/extrabiomes/extrabiomes.cfg). The settings are:
 * _crackedsand.growth.enable_: Set this to true or false to tell cracked sand whether it should grow or not. This setting determines whether cracked sand is awake.
 * _crackedsand.growthoutsidewasteland.allow_: If cracked sand growth is enabled above, this is set to true or false to control whether cracked sand may grow outside of a wasteland biome. This setting allows you to have growing cracked sand, without it having the potential to take over your world.
 
