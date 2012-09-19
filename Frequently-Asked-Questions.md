@@ -1,5 +1,6 @@
 ### [What can I do with the mod under the license?](#licenserights)
 ### [How do I enable classic (no custom blocks) mode?](#classicmode)
+### [How do I control the growth of cracked sand?](#crackedsand)
 ### [How do I properly install Minecraft Forge?](#forgeinstall)
 
 <a name="licenserights"></a>
@@ -11,6 +12,12 @@ Anything except claim it as your own, all without asking permission, including:
 <a name="classicmode"></a>
 ## How do I enable classic (no custom blocks) mode?
 You can disable custom blocks by setting their ids to 0 in the config file. The mod is designed to default to vanilla blocks when custom blocks are disabled, so you can enable "classic" mode by setting all custom block ids to 0.
+
+<a name="crackedsand"></a>
+## How do I control the growth of cracked sand?
+Change settings in the config file (.minecraft/config/extrabiomes/extrabiomes.cfg). The settings are:
+* _crackedsand.growth.enable_: Set this to true or false to tell cracked sand whether it should grow or not. This setting determines whether cracked sand is awake.
+* _crackedsand.growthoutsidewasteland.allow_: If cracked sand growth is enabled above, this is set to true or false to control whether cracked sand may grow outside of a wasteland biome. This setting allows you to have growing cracked sand, without it having the potential to take over your world.
 
 <a name="forgeinstall"></a>
 ## How do I properly install Minecraft Forge?
