@@ -14,7 +14,7 @@ You can disable custom blocks by setting their ids to 0 in the config file. The 
 
 <a name="forgeinstall"></a>
 ## How do I properly install Minecraft Forge?
-**Client**
+**Client / Single Player**
 
 1. Download the [latest recommended universal build](http://jenkins.minecraftforge.net:7070/job/Forge/forge-recommended/). _Do not download the source archive._
 2. Open that forge download with an archiver. I recommend [7zip](http://www.7-zip.org/).
