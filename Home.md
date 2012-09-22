@@ -13,6 +13,7 @@ _Welcome to the ExtrabiomesXL wiki!_
 ## Mod Details
 * [Change log](/ExtrabiomesXL/ExtrabiomesXL/wiki/Change-Log)
 * [Source code](../ExtrabiomesXL)
+* [Biome Ids Used](https://github.com/ExtrabiomesXL/ExtrabiomesXL/wiki/Biome-IDs)
 * [Downloads](../ExtrabiomesXL/downloads)
 * [Issue Tracking System](../ExtrabiomesXL/issues)
 * [Minecraft Forum Thread](http://www.minecraftforum.net/topic/1090288-)
