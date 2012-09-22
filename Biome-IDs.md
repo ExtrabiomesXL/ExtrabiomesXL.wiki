@@ -1,0 +1,30 @@
+These are the BiomeIDs used in the mod:
+
+    ALPINE              32
+    AUTUMNWOODS         33
+    BIRCHFOREST         34
+    EXTREMEJUNGLE       35
+    FORESTEDHILLS       36
+    FORESTEDISLAND      37
+    GLACIER             38
+    GREENHILLS          39
+    GREENSWAMP          40
+    ICEWASTELAND        41
+    MARSH               42
+    MEADOW              43
+    MINIJUNGLE          44
+    MOUNTAINDESERT      45
+    MOUNTAINRIDGE       46
+    MOUNTAINTAIGA       47
+    PINEFOREST          48
+    RAINFOREST          49
+    REDWOODFOREST       50
+    REDWOODLUSH         51
+    SAVANNA             52
+    SHRUBLAND           53
+    SNOWYFOREST         54
+    SNOWYRAINFOREST     55
+    TEMPORATERAINFOREST 56
+    TUNDRA              57
+    WASTELAND           58
+    WOODLANDS           59
