@@ -17,4 +17,4 @@ _Welcome to the ExtrabiomesXL wiki!_
 * [Downloads](../ExtrabiomesXL/downloads)
 * [Issue Tracking System](../ExtrabiomesXL/issues)
 * [Minecraft Forum Thread](http://www.minecraftforum.net/topic/1090288-)
-* [License](https://raw.github.com/ExtrabiomesXL/ExtrabiomesXL/master/MMPL-1.0.txt)
+* [License](/ExtrabiomesXL/ExtrabiomesXL/wiki/License)
