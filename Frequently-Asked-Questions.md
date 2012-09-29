@@ -8,10 +8,8 @@
 ### [How do I properly install Minecraft Forge?](#forgeinstall)
 
 <a name="licenserights"></a>
-## What can I do with the mod under the [license](raw.github.com/ExtrabiomesXL/ExtrabiomesXL/master/MMPL-1.0.txt)?
-Anything except claim it as your own, all without asking permission, including:
-* Release it in a mod pack
-* Reuse the source code (as long as you maintain the same license for your derivative work)
+## What can I do with the mod under the [license](/ExtrabiomesXL/ExtrabiomesXL/wiki/License)?
+To determine your rights under the Creative Commons Attribution-ShareAlike 3.0 Unported License, visit the [information page](http://creativecommons.org/licenses/by-sa/3.0/deed.en_US).
 
 <a name="classicmode"></a>
 ## How do I enable classic (no custom blocks) mode?
