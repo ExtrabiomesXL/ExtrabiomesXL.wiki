@@ -3,4 +3,4 @@ Biomes in Minecraft have their grass, foliage, water, and fog colors gradient ba
 ***
 ![Biome color table.](http://i.imgur.com/IpeYB.png)
 
-The temperature percentage goes from bottom to top and the rain percentage goes from left to right. 
+The temperature percentage goes from bottom to top and the rain percentage goes from left to right. The temperature or rain values that are listed with the name of one of Minecraft's vanilla biomes means the value is the same as the biome named.
