@@ -14,7 +14,7 @@
     - Red cobble and Red Rock Brick stairs
  - Recipes for all of the above
  - Biomes ids can now be changed in the config file.
- - Biomes can now be **hard** disabled, meaning removed from the game completely, buy setting their ids to '0'. Hard disabling a biomes means that the biome is never created, so it is not used in terrain generation and is also not available to other mods for use.
+ - Biomes can now be **hard** disabled, meaning removed from the game completely, by setting their ids to '0'. Hard disabling a biomes means that the biome is never created, so it is not used in terrain generation and is also not available to other mods for use.
 - All blocks and items can be disabled by setting their ids to 0. Sometimes disabling one block may cause related items to also be disabled. For example, disabling one quarter log disables all four quarter logs.
 - Fixed incompatibilities with ID Resolver. Use it as needed.
 - Fixed flower generation.
