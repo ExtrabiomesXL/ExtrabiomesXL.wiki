@@ -23,6 +23,13 @@
 - Added the Log Turner tool, which can turn all vanilla logs and Extrabiomes logs, recipe below.
 - Added interface to the API to allow other mods' blocks interact with the Log turner, however the author desires.
 
+Log Turner recipe:
+
+    ss
+    s
+    ss
+    s = stick
+
 3.0.0
 -----
  - Updated code to Minecraft 1.3.2
