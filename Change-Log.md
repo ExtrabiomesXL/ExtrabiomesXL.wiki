@@ -1,3 +1,28 @@
+3.1.0
+-----
+ - The mod has now been partitioned internally so that modules of it can be disabled in the config file. The modules:
+    - *SUMMA* - the core of the mod. Disabling this disables the mod. Contains all naturally occurring blocks and terrain generation features.
+    - *CAUTIA* - Contains dangerous features. contains quicksand and quicksand spawns. Will contain the new cracked sand system in a future release.
+    - *FABRICA* - Contains recipes for converting natural resources into other things. contains all first level manufactured blocks (such as planks, slabs and stairs)
+    - *AMICA* - contains mod integration features, currently only Buildcraft oil spawns. Each mod integration feature will disable itself if the required mods are not installed, or they can all be disabled by disabling this module.
+ - Cracked Sand growth has been temporarily disabled.
+ - New blocks have been added:
+    - Acacia, Fir and Redwood logs
+    - Fir and Redwood quarter logs for 2x2 trees. Oak quarter logs, currently unused.
+    - Acacia, Fir and Redwood planks, slabs and stairs.
+    - Red Rock, Red Cobble and Red Rock Brick slabs
+    - Red cobble and Red Rock Brick stairs
+ - Recipes for all of the above
+ - Biomes ids can now be changed in the config file.
+ - Biomes can now be **hard** disabled, meaning removed from the game completely, buy setting their ids to '0'. Hard disabling a biomes means that the biome is never created, so it is not used in terrain generation and is also not available to other mods for use.
+- All blocks and items can be disabled by setting their ids to 0. Sometimes disabling one block may cause related items to also be disabled. For example, disabling one quarter log disables all four quarter logs.
+- Fixed incompatibilities with ID Resolver. Use it as needed.
+- Fixed flower generation.
+- Replaced the correct trees in Snowy Rainforests
+- Custom tall grass is now flammable.
+- Added the Log Turner tool, which can turn all vanilla logs and Extrabiomes logs, recipe below.
+- Added interface to the API to allow other mods' blocks interact with the Log turner, however the author desires.
+
 3.0.0
 -----
  - Updated code to Minecraft 1.3.2
