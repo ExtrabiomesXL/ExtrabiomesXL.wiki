@@ -1,3 +1,6 @@
+In progress *(available in development builds)*
+-----
+
 3.1.0
 -----
  - The mod has now been partitioned internally so that modules of it can be disabled in the config file. The modules:
