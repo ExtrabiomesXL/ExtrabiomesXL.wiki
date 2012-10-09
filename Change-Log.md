@@ -1,5 +1,7 @@
-In progress *(available in development builds)*
+In progress
 -----
+*(available in development builds)*
+ - Nothing currently.
 
 3.1.0
 -----
