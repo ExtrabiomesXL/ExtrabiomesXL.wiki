@@ -1,7 +1,11 @@
 In progress
 -----
-*(available in development builds)*
- - Nothing currently.
+*(available in development build 3.1.0.c.98)*
+ - Fixed custom planks to sticks recipe.
+ - Harvesting or picking a quarter log now consistently drops only one blockID.
+ - Fixed Log Turner to work in SMP.
+ - Log turner now has a sound.
+ - Log turner API improved to use the Forge event bus.
 
 3.1.0
 -----
