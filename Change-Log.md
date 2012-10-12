@@ -1,5 +1,9 @@
 In progress
 -----
+*(available in development build 3.1.0.d.102)*
+ - Fixed custom planks to bed recipe.
+ - Fixed red cobble stair texture.
+
 *(available in development build 3.1.0.c.98)*
  - Fixed custom planks to sticks recipe.
  - Harvesting or picking a quarter log now consistently drops only one blockID.
