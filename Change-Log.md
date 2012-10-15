@@ -1,5 +1,8 @@
 In progress
 -----
+*(available in development build 3.1.0.e.108)*
+ - Compatibility patch for TreeCapitator.
+
 *(available in development build 3.1.0.d.102)*
  - Fixed custom planks to bed recipe.
  - Fixed red cobble stair texture.
