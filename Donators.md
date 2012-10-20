@@ -1,25 +1,14 @@
 **Please note that all donation profit goes to MisterFiber and MisterFiber only. ScottKillen has specifically requested to not make any profit from ExtrabiomesXL.**
 
-**KaciFox:** $25.00
-
-**redwaller66:** $20.00
-
-**Greyhawk:** $10.00
-
-**TheWhipMan:** $10.00
-
-**pero:** $10.00
-
-**Jacob:** $5.00
-
-**minecraftbloww:** $5.00
-
-**cmforest:** $5.00
-
-**Daniel:** $5.00
-
-**David:** $5.00
-
-**Krystyna:** $2.50
-
-**Elijah:** $1.00
+* **KaciFox:** 5.00
+* **redwaller66:** 0.00
+* **Greyhawk:** 0.00
+* **TheWhipMan:** 0.00
+* **pero:** 0.00
+* **Jacob:** .00
+* **minecraftbloww:** .00
+* **cmforest:** .00
+* **Daniel:** .00
+* **David:** .00
+* **Krystyna:** .50
+* **Elijah:** .00
