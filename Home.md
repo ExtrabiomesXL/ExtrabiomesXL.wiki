@@ -9,6 +9,7 @@ _Welcome to the ExtrabiomesXL wiki!_
 * [Screenshots](/ExtrabiomesXL/ExtrabiomesXL/wiki/Screenshots)
 * [Forum Signature Banners](/ExtrabiomesXL/ExtrabiomesXL/wiki/Signature-Banners)
 * [Frequently Asked Questions](/ExtrabiomesXL/ExtrabiomesXL/wiki/Frequently-Asked-Questions)
+* [Donators](/ExtrabiomesXL/ExtrabiomesXL/wiki/Donators)
 
 ## Mod Details
 * [Change log](/ExtrabiomesXL/ExtrabiomesXL/wiki/Change-Log)
