@@ -1,4 +1,4 @@
-**Please note that all donation profit goes to MisterFiber and MisterFiber only. ScottKillen has specifically requested to not make any profit from ExtrabiomesXL.**
+**Please note that all ExtrabiomesXL profit goes to MisterFiber and MisterFiber only. ScottKillen has specifically requested to not make any profit from ExtrabiomesXL.**
 
 * **KaciFox:** 5.00
 * **redwaller66:** 0.00
