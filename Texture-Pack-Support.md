@@ -1,6 +1,7 @@
 The following texture packs provide support for ExtrabiomesXL:
 
 ## 16x
+* [Postercraft Support](https://dl.dropbox.com/u/33840663/Minecraft/Texture%20Packs/Postercraft%20Mod%20Support/Postercraft%20-%20ExtraBiomesXL.zip) by BlackViper for [Postercraft](http://www.planetminecraft.com/texture_pack/minecraft-poster/)
 * [Smoothic Support](http://www.mediafire.com/?8m4jv5sn42oe0ki) by Smoothic for [Smoothic](http://www.planetminecraft.com/texture_pack/smoothic/)
 
 ## 32x
