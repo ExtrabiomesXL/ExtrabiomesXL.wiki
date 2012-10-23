@@ -2,7 +2,9 @@ In progress
 -----
 *(unreleased)*
  - Upgrade to Minecraft 1.4.
- - Fixed sign recipe to produce 3 signs
+ - Fixed sign recipe to produce 3 signs.
+ - Fixed crash caused by hard disabling wasteland biome with Buildcraft installed.
+ - Fixed incorrect texture being used for flowers.
 
 *(available in development build 3.1.0.e.108)*
  - Compatibility patch for TreeCapitator.
