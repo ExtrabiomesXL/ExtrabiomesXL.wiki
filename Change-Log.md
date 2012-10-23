@@ -1,5 +1,9 @@
 In progress
 -----
+*(unreleased)*
+ - Upgrade to Minecraft 1.4.
+ - Fixed sign recipe to produce 3 signs
+
 *(available in development build 3.1.0.e.108)*
  - Compatibility patch for TreeCapitator.
 
