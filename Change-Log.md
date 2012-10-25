@@ -1,19 +1,12 @@
-In progress
+3.2.0
 -----
-*(unreleased)*
- - Upgrade to Minecraft 1.4.
+ - Upgrade to Minecraft 1.4.2
  - Fixed sign recipe to produce 3 signs.
  - Fixed crash caused by hard disabling wasteland biome with Buildcraft installed.
  - Fixed incorrect texture being used for flowers.
-
-*(available in development build 3.1.0.e.108)*
  - Compatibility patch for TreeCapitator.
-
-*(available in development build 3.1.0.d.102)*
  - Fixed custom planks to bed recipe.
  - Fixed red cobble stair texture.
-
-*(available in development build 3.1.0.c.98)*
  - Fixed custom planks to sticks recipe.
  - Harvesting or picking a quarter log now consistently drops only one blockID.
  - Fixed Log Turner to work in SMP.
