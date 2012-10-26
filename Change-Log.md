@@ -1,3 +1,10 @@
+In Progress
+-----
+*(available in development release release 3.2.1)*
+ - Adjusted biome colors per MisterFiber's original settings.
+ - Added wooden slabs to Forge Ore Dictionary.
+ - Added recipe for wooden buttons from planks.
+
 3.2.0
 -----
  - Upgrade to Minecraft 1.4.2
