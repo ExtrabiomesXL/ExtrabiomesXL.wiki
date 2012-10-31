@@ -1,5 +1,12 @@
 In Progress
 -----
+*(available in development release release 3.2.2)*
+ - Added wood stairs to the Forge Ore dictionary.
+ - Updated to the latest recommended Forge build. (build 3.0.1.349)
+ - Added red cobblestone walls.
+ - Made some internal architectural tweaks.
+ - Restored biomes to Fiber's original colors.
+
 *(available in development release release 3.2.1)*
  - Adjusted biome colors per MisterFiber's original settings.
  - Added wooden slabs to Forge Ore Dictionary.
