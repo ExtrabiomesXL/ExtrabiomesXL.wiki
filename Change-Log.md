@@ -1,5 +1,11 @@
 In Progress
 -----
+*(available in development release release 3.2.3)*
+ - Fixed disableRain in certain biomes. Hi, @Eloraam
+ - Fixed blockID conflicts so they disable blocks instead of crashing the game. Check your forge logs!
+ - Added slime spawns to green swamps.
+ - Added silverfish block generation in biomes where emeralds spawn.
+
 *(available in development release release 3.2.2)*
  - Added wood stairs to the Forge Ore dictionary.
  - Updated to the latest recommended Forge build. (build 3.0.1.349)
