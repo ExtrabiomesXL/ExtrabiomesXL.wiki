@@ -6,6 +6,7 @@
 ### [Can all vanilla biomes be disabled?](#disableall)
 ### [Why do some vanilla biomes appear even when I disable them?](#stubbornbiomes)
 ### [How do I properly install Minecraft Forge?](#forgeinstall)
+### [I have an issue and need support. What information do you need?](#support)
 
 <a name="licenserights"></a>
 ## What can I do with the mod under the [license](/ExtrabiomesXL/ExtrabiomesXL/wiki/License)?
@@ -62,3 +63,19 @@ Mojang blends biomes to vary terrain and help with transitions. The [Minecraft w
 4. Copy the files from inside the forge download into the minecraft_server.jar file.
 5. Close both archives and run your server once. Exit the game.
 6. If you have done everything right, you will now have a 'mods' folder in the same folder where you run minecraft_server.jar.
+
+<a name="support"></a>
+## I have an issue and need support. What information do you need?
+If you have any problems or questions, please ask in the forum, but note that we can almost never diagnose or fix anything without a *complete* log file. You should post your *complete* log (ForgeModLoader-0.log -or- ForgeModLoader-client-0.log) on [pastebin.com](http://pastebin.com/) and then post a link to it here on the forum. The community around this thread likes solving support issues and the most important step you can take is posting your *complete* log file.
+
+Any support requests should be handled publicly where everyone can benefit. *Please do not PM the team members with support requests!*
+
+Please post a link to your *complete* log file on [pastebin.com](http://pastebin.com/) if you need help solving a support issue.
+
+**Note:** Failure to post *complete* log files reduces the likelihood that you will achieve a successful outcome to your support issue.
+
+**How to receive support if you do not have a crash report**
+In the event that Minecraft didn't crash and you did not get a crash report, don't worry. Crash reports are not helpful or wanted. To receive support for your issue, post a *complete* log by following the above instructions.
+
+**Crashes with shaders**
+Extrabiome's huge trees overpower Sonic Ether's Unbelievable Shaders, causing them to crash when rendering lush biomes. volDeus has figured out a way to tweak the shaders so that they don't crash and instead produce amazing renders. You can get his fix [here](http://www.minecraftforum.net/topic/1453935-).
