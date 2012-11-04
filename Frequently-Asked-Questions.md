@@ -6,7 +6,7 @@
 ### [Can all vanilla biomes be disabled?](#disableall)
 ### [Why do some vanilla biomes appear even when I disable them?](#stubbornbiomes)
 ### [How do I properly install Minecraft Forge?](#forgeinstall)
-### [I have an issue and need support. What information do you need?](#support)
+### [I have an issue and need support. What information do I need to provide?](#support)
 
 <a name="licenserights"></a>
 ## What can I do with the mod under the [license](/ExtrabiomesXL/ExtrabiomesXL/wiki/License)?
@@ -65,8 +65,8 @@ Mojang blends biomes to vary terrain and help with transitions. The [Minecraft w
 6. If you have done everything right, you will now have a 'mods' folder in the same folder where you run minecraft_server.jar.
 
 <a name="support"></a>
-## I have an issue and need support. What information do you need?
-If you have any problems or questions, please ask in the forum, but note that we can almost never diagnose or fix anything without a *complete* log file. You should post your *complete* log (ForgeModLoader-0.log -or- ForgeModLoader-client-0.log) on [pastebin.com](http://pastebin.com/) and then post a link to it here on the forum. The community around this thread likes solving support issues and the most important step you can take is posting your *complete* log file.
+## I have an issue and need support. What information do I need to provide?
+If you have any problems or questions, please ask in [the forum](http://www.minecraftforum.net/topic/1090288-), but note that we can almost never diagnose or fix anything without a *complete* log file. You should post your *complete* log (ForgeModLoader-0.log -or- ForgeModLoader-client-0.log) on [pastebin.com](http://pastebin.com/) and then post a link to it on the forum. The community around this thread likes solving support issues and the most important step you can take is posting your *complete* log file.
 
 Any support requests should be handled publicly where everyone can benefit. *Please do not PM the team members with support requests!*
 
