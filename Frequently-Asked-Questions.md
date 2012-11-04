@@ -7,6 +7,7 @@
 ### [Why do some vanilla biomes appear even when I disable them?](#stubbornbiomes)
 ### [How do I properly install Minecraft Forge?](#forgeinstall)
 ### [I have an issue and need support. What information do I need to provide?](#support)
+### [I have a crash that mentions the Extrabiomes API (extrabiomes.api.Api). What do I do?](#api-crash)
 
 <a name="licenserights"></a>
 ## What can I do with the mod under the [license](/ExtrabiomesXL/ExtrabiomesXL/wiki/License)?
@@ -79,3 +80,7 @@ In the event that Minecraft didn't crash and you did not get a crash report, don
 
 **Crashes with shaders**
 Extrabiome's huge trees overpower Sonic Ether's Unbelievable Shaders, causing them to crash when rendering lush biomes. volDeus has figured out a way to tweak the shaders so that they don't crash and instead produce amazing renders. You can get his fix [here](http://www.minecraftforum.net/topic/1453935-).
+
+<a name="api-crash"></a>
+## I have a crash that mentions the Extrabiomes API (extrabiomes.api.Api). What do I do?
+Another mod has included an older copy of our API. Delete the "extrabiomes/api" folder from that mod's archive.
