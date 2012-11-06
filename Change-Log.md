@@ -1,3 +1,9 @@
+*(available in development version 3.3.1)*
+ - Merged code from [mistaqur](https://github.com/mistaqur) to allow saplings to be used in Forestry fermenter. Thanks **mistaqur**!
+ - Added code to complete [Forestry](http://forestry.sengir.net/wiki/) integration:
+   - Saplings can be used in tree farms
+   - Blocks are sorted into Forestry backpacks
+
 3.3.0
 -----
  - Added rare legend oak spawns.
