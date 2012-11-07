@@ -1,3 +1,9 @@
+In Progress
+-----
+*(unreleased)*
+- Updated to Minecraft 1.4.3
+- Fixed issue ([#176](https://github.com/ExtrabiomesXL/ExtrabiomesXL/issues/176)) of transparent RedRock blocks.
+
 *(available in development version 3.3.1)*
  - Merged code from [mistaqur](https://github.com/mistaqur) to allow saplings to be used in Forestry fermenter. Thanks **mistaqur**!
  - Added code to complete [Forestry](http://forestry.sengir.net/wiki/) integration:
