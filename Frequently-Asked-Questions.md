@@ -5,7 +5,6 @@
 ### [How do I control which biomes are used in terrain generation?](#biomecontrol)
 ### [Can all vanilla biomes be disabled?](#disableall)
 ### [Why do some vanilla biomes appear even when I disable them?](#stubbornbiomes)
-### [What if I really, really, really want to  play without those biomes?](#Mystcraft)
 ### [How do I properly install Minecraft Forge?](#forgeinstall)
 ### [I have an issue and need support. What information do I need to provide?](#support)
 ### [I have a crash that mentions the Extrabiomes API (extrabiomes.api.Api). What do I do?](#api-crash)
@@ -44,10 +43,6 @@ No. Mojang forces the use of some biomes such as Oceans and Ice Plains. The only
 <a name="stubbornbiomes"></a>
 ## Why do some vanilla biomes appear even when they are disabled them?
 Mojang blends biomes to vary terrain and help with transitions. The [Minecraft wiki](http://www.minecraftwiki.net/wiki/Biome) describes 'technical' biomes that are used in this way. For certain biomes, other vanilla biomes are used as 'technical' biomes. For example, when generating the plains biome, Minecraft uses the forest biome to mix in copses of trees within the plain. in this case, if you have disabled Forest but enable Plains, small bits of Forest will still appear because Mojang uses forests to create the Plain.
-
-<a name="Mystcraft"></a>
-## What if I really, really, really want to eliminate some biomes?
-A mod called "Mystcraft" exists. At it's heart, it is a dimension manager mod that also allows you to create new dimensions (called "ages"), based on a recipe that you create in-game. You could create a world by giving it a list of only the biomes you want to use. Be aware that it has some differences; the "ages" it creates this way do not have the normal minecraft layout (so landscape will look different), and neither The Nether nor The End can be reached from an "age". See http://www.minecraftforum.net/topic/918541- for more.
 
 <a name="forgeinstall"></a>
 ## How do I properly install Minecraft Forge?
