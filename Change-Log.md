@@ -5,6 +5,7 @@ In Progress
 - Fixed issue ([#176](https://github.com/ExtrabiomesXL/ExtrabiomesXL/issues/176)) of transparent RedRock blocks.
 - For RichardG, added saplings and leavers to the Forge Ore Dictionary. Issue [#177](https://github.com/ExtrabiomesXL/ExtrabiomesXL/issues/177).
 - Fixed bug to allow torches to be p[laced on red cobblestone wall. Issue [#173](https://github.com/ExtrabiomesXL/ExtrabiomesXL/issues/173).
+- Fixed logging to be responsive to log level
 
 *(available in development version 3.3.1)*
  - Merged code from [mistaqur](https://github.com/mistaqur) to allow saplings to be used in Forestry fermenter. Thanks **mistaqur**!
