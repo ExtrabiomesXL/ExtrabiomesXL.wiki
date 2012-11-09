@@ -8,6 +8,7 @@ In Progress
 - Fixed logging to console to be responsive to log level.
 - Added code to support localization.
 - Red Rock can now be efficiently converted to clay in Forestry's carpenter. (Thanks again, **mistaqur**!)
+- Fixed bug causing custom green leaves to spontaneously decay. Reported by Steelfeathers and confirmed by DanZilla90. Thanks, y'all!
 
 *(available in development version 3.3.1)*
  - Merged code from [mistaqur](https://github.com/mistaqur) to allow saplings to be used in Forestry fermenter. Thanks **mistaqur**!
