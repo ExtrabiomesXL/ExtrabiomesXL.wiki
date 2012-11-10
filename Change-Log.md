@@ -1,7 +1,7 @@
 In Progress
 -----
 *(unreleased)*
-- Updated to Minecraft 1.4.3
+- Updated to Minecraft 1.4.4 (and 1.4.3)
 - Fixed issue ([#176](https://github.com/ExtrabiomesXL/ExtrabiomesXL/issues/176)) of transparent RedRock blocks.
 - For RichardG, added saplings and leavers to the Forge Ore Dictionary. Issue [#177](https://github.com/ExtrabiomesXL/ExtrabiomesXL/issues/177).
 - Fixed bug to allow torches to be placed on red cobblestone wall. Issue [#173](https://github.com/ExtrabiomesXL/ExtrabiomesXL/issues/173).
@@ -10,6 +10,9 @@ In Progress
 - Red Rock can now be efficiently converted to clay in Forestry's carpenter. (Thanks again, **mistaqur**!)
 - Fixed bug causing custom green leaves to spontaneously decay. Reported by Steelfeathers and confirmed by DanZilla90. Thanks, y'all!
 - Added German localization prepared by Galaxy_2Alex. Thank you!
+- Added French localization prepared by Cat121. Thank you! (MisterFiber) (Mokradin and SmogShadowSeth also submitted French translations.)
+- Added Portuguese localization prepared by Vazkii. Thank you!
+- Fixed unstable rain disabling code. (MisterFiber)
 
 *(available in development version 3.3.1)*
  - Merged code from [mistaqur](https://github.com/mistaqur) to allow saplings to be used in Forestry fermenter. Thanks **mistaqur**!
