@@ -13,6 +13,7 @@ In Progress
 - Added French localization prepared by Cat121. Thank you! (MisterFiber) (Mokradin and SmogShadowSeth also submitted French translations.)
 - Added Portuguese localization prepared by Vazkii. Thank you!
 - Fixed unstable rain disabling code. (MisterFiber)
+- Added Buildcraft facades for solid blocks.
 
 *(available in development version 3.3.1)*
  - Merged code from [mistaqur](https://github.com/mistaqur) to allow saplings to be used in Forestry fermenter. Thanks **mistaqur**!
