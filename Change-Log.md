@@ -14,6 +14,9 @@ In Progress
 - Added Portuguese localization prepared by Vazkii. Thank you!
 - Fixed unstable rain disabling code. (MisterFiber)
 - Added Buildcraft facades for solid blocks.
+- Added IndustrialCraft 2 integration.
+  - Plantball recipes from saplings and leaf blocks
+  - Biome bonuses for crops
 
 *(available in development version 3.3.1)*
  - Merged code from [mistaqur](https://github.com/mistaqur) to allow saplings to be used in Forestry fermenter. Thanks **mistaqur**!
