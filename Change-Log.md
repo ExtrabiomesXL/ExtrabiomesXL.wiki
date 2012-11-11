@@ -17,6 +17,7 @@ In Progress
 - Added IndustrialCraft 2 integration.
   - Plantball recipes from saplings and leaf blocks
   - Biome bonuses for crops
+- Added ThermalExpansion integration (Our logs work in the sawmill)
 
 *(available in development version 3.3.1)*
  - Merged code from [mistaqur](https://github.com/mistaqur) to allow saplings to be used in Forestry fermenter. Thanks **mistaqur**!
