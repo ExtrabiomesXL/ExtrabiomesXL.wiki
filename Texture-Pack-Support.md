@@ -7,6 +7,7 @@ The following texture packs provide support for ExtrabiomesXL:
 (http://www.planetminecraft.com/texture_pack/tiny-pixels-addons/) by Vova Gendel for [Tiny Pixels](http://www.planetminecraft.com/texture_pack/8x-100-tiny-pixels-by-leostereo/)
 
 ## 32x
+* [Johnsmith support](http://www.minecraftforum.net/topic/26727-johnsmith-texture-pack-v97-32x-142/page__st__5040#entry19099667) by Baleur for [Johnsmith](http://www.minecraftforum.net/topic/26727-)
 * [Summerfields support](http://www.mediafire.com/?bwi18dic4iwbuhu) by CuddleWoozle for [Summerfields](http://www.minecraftforum.net/topic/424521-)
 
 ## 64x
