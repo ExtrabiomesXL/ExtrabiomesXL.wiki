@@ -1,6 +1,6 @@
 In Progress
 -----
-*(unreleased development version 3.3.2)*
+*(available in development version 3.3.2)*
 - Updated to Minecraft 1.4.4 (and 1.4.3)
 - Fixed issue ([#176](https://github.com/ExtrabiomesXL/ExtrabiomesXL/issues/176)) of transparent RedRock blocks.
 - For RichardG, added saplings and leavers to the Forge Ore Dictionary. Issue [#177](https://github.com/ExtrabiomesXL/ExtrabiomesXL/issues/177).
