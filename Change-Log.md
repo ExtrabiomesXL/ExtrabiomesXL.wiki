@@ -1,6 +1,5 @@
-In Progress
+3.4.0 (to be released upon the release of Minecraft 1.4.4)
 -----
-*(available in development version 3.3.2)*
 - Updated to Minecraft 1.4.4 (and 1.4.3)
 - Fixed issue ([#176](https://github.com/ExtrabiomesXL/ExtrabiomesXL/issues/176)) of transparent RedRock blocks.
 - For RichardG, added saplings and leavers to the Forge Ore Dictionary. Issue [#177](https://github.com/ExtrabiomesXL/ExtrabiomesXL/issues/177).
@@ -18,12 +17,11 @@ In Progress
   - Plantball recipes from saplings and leaf blocks
   - Biome bonuses for crops
 - Added ThermalExpansion integration (Our logs work in the sawmill)
-
-*(available in development version 3.3.1)*
- - Merged code from [mistaqur](https://github.com/mistaqur) to allow saplings to be used in Forestry fermenter. Thanks **mistaqur**!
- - Added code to complete [Forestry](http://forestry.sengir.net/wiki/) integration:
-   - Saplings can be used in tree farms
-   - Blocks are sorted into Forestry backpacks
+- Added ExtrabiomesXL creative mod tab to contain the mod's blocks. (MisterFiber)
+- Merged code from [mistaqur](https://github.com/mistaqur) to allow saplings to be used in Forestry fermenter. Thanks **mistaqur**!
+- Added code to complete [Forestry](http://forestry.sengir.net/wiki/) integration:
+  - Saplings can be used in tree farms
+  - Blocks are sorted into Forestry backpacks
 
 3.3.0
 -----
