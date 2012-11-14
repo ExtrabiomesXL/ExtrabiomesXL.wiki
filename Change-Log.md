@@ -1,4 +1,4 @@
-3.4.0 (to be released upon the release of Minecraft 1.4.4)
+3.4.0
 -----
 - Updated to Minecraft 1.4.4 (and 1.4.3)
 - Fixed issue ([#176](https://github.com/ExtrabiomesXL/ExtrabiomesXL/issues/176)) of transparent RedRock blocks.
