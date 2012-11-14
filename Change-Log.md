@@ -2,7 +2,7 @@
 -----
 - Updated to Minecraft 1.4.4 (and 1.4.3)
 - Fixed issue ([#176](https://github.com/ExtrabiomesXL/ExtrabiomesXL/issues/176)) of transparent RedRock blocks.
-- For RichardG, added saplings and leavers to the Forge Ore Dictionary. Issue [#177](https://github.com/ExtrabiomesXL/ExtrabiomesXL/issues/177).
+- For RichardG, added saplings and leaves to the Forge Ore Dictionary. Issue [#177](https://github.com/ExtrabiomesXL/ExtrabiomesXL/issues/177).
 - Fixed bug to allow torches to be placed on red cobblestone wall. Issue [#173](https://github.com/ExtrabiomesXL/ExtrabiomesXL/issues/173).
 - Fixed logging to console to be responsive to log level.
 - Added code to support localization.
