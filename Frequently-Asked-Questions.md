@@ -41,7 +41,7 @@ ExtrabiomesXL doesn't generate any terrain. Instead, ExtrabiomesXL informs Minec
 No. Mojang forces the use of some biomes such as Oceans and Ice Plains. The only vanilla biomes that can be disabled are the ones that have _vanilla._'biome'_.enablegeneration_ in the config file (.minecraft/config/extrabiomes/extrabiomes.cfg).
 
 <a name="stubbornbiomes"></a>
-## Why do some vanilla biomes appear even when they are disabled them?
+## Why do some vanilla biomes appear even when I disable them?
 Mojang blends biomes to vary terrain and help with transitions. The [Minecraft wiki](http://www.minecraftwiki.net/wiki/Biome) describes 'technical' biomes that are used in this way. For certain biomes, other vanilla biomes are used as 'technical' biomes. For example, when generating the plains biome, Minecraft uses the forest biome to mix in copses of trees within the plain. in this case, if you have disabled Forest but enable Plains, small bits of Forest will still appear because Mojang uses forests to create the Plain.
 
 <a name="forgeinstall"></a>
