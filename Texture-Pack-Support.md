@@ -4,6 +4,7 @@ The following texture packs provide support for ExtrabiomesXL:
 * [Dandelion] (http://www.minecraftforum.net/topic/1520670-) by Steelfeathers
 * [Postercraft Support](https://dl.dropbox.com/u/33840663/Minecraft/Texture%20Packs/Postercraft%20Mod%20Support/Postercraft%20-%20ExtraBiomesXL.zip) by BlackViper for [Postercraft](http://www.planetminecraft.com/texture_pack/minecraft-poster/)
 * [Smoothic Support](http://www.mediafire.com/?8m4jv5sn42oe0ki) by Smoothic for [Smoothic](http://www.planetminecraft.com/texture_pack/smoothic/)
+* [Soartex Fanver](http://www.minecraftforum.net/topic/824150-) by SoartexFanver
 * [Tiny Pixels Support]
 (http://www.planetminecraft.com/texture_pack/tiny-pixels-addons/) by Vova Gendel for [Tiny Pixels](http://www.planetminecraft.com/texture_pack/8x-100-tiny-pixels-by-leostereo/)
 
