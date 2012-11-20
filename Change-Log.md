@@ -3,7 +3,7 @@ In Progress
 *(not released)*
 - Added Brazilian Portuguese by Cassiobsk8 
 
-3.5.0 (not yet released)
+3.5.0
 -----
 - Updated to Minecraft 1.4.5
 
