@@ -1,6 +1,9 @@
 In Progress
 -----
 *(not released)*
+- Added cactus paste item (**Note texture pack authors**: new texture at index 111)
+  - Cactus *or* 4x tiny cactus can be crafted to cactus paste
+  - Cactus paste can be smelted to Cactus Green dye
 - Fixed texture of red cobble walls.
 - relected change of venue for Liquid API (mistaqur)
 - Added Brazilian Portuguese by Cassiobsk8 
