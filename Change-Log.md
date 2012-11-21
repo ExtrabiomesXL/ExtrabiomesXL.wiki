@@ -1,6 +1,8 @@
 In Progress
 -----
 *(not released)*
+- Fixed texture of red cobble walls.
+- relected change of venue for Liquid API (mistaqur)
 - Added Brazilian Portuguese by Cassiobsk8 
 
 3.5.0
