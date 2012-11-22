@@ -5,8 +5,12 @@ In Progress
   - Cactus *or* 4x tiny cactus can be crafted to cactus paste
   - Cactus paste can be smelted to Cactus Green dye
 - Fixed texture of red cobble walls.
-- relected change of venue for Liquid API (mistaqur)
 - Added Brazilian Portuguese by Cassiobsk8 
+
+3.5.0a
+-----
+- Fixed buggy plugins for IC2 and Buildcraft
+- Relected change of venue for Liquid API (mistaqur)
 
 3.5.0
 -----
