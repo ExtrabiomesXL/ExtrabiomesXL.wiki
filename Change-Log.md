@@ -1,6 +1,7 @@
 In Progress
 -----
 *(not released)*
+- Fixed strange oak/spruce hybrids appearing in the autumn woods biome.
 - Added cactus paste item ( **Note texture pack authors:** new texture at index 111)
   - Cactus *or* 4x tiny cactus can be crafted to cactus paste
   - Cactus paste can be smelted to Cactus Green dye
