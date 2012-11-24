@@ -7,6 +7,10 @@ In Progress
 - Fixed texture of red cobble walls.
 - Added Brazilian Portuguese by Cassiobsk8 
 
+3.5.0b
+-----
+- Fixed crashbug caused by hard disabling mountainridge or wasteland biomes.
+
 3.5.0a
 -----
 - Fixed buggy plugins for IC2 and Buildcraft
