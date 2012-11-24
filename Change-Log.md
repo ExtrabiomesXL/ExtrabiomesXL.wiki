@@ -1,6 +1,7 @@
 In Progress
 -----
-*(not released)*
+*(released as 3.5.1)*
+- Fixed saplings so they replace soil with sand when growing trees while rooted in forestry humus.
 - Fixed strange oak/spruce hybrids appearing in the autumn woods biome.
 - Added cactus paste item ( **Note texture pack authors:** new texture at index 111)
   - Cactus *or* 4x tiny cactus can be crafted to cactus paste
