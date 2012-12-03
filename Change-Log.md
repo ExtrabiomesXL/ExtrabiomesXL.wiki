@@ -1,6 +1,6 @@
 In Progress
 -----
-*(released as 3.5.)*
+*(released as 3.5.2)*
 - Added support for Minecraft Forge's new config file directives. (Forge 6.4.1.404 and later required.)
 
 *(released as 3.5.1)*
