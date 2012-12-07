@@ -20,8 +20,10 @@ Mostly flat terrain with some mountains of varying height, exclusive brown, oran
 <br>Ground Cover: Grass
 <br>Trees: Oak, Purple Autumn, Brown Autumn, Orange Autumn, Yellow Autumn
 <br>Plants:
+<br>Fauna:
 <br>Temperature: Normal
 <br>Humidity: Normal
+
 <br>![Autumn Woods biome](http://i.imgur.com/0mfVcl.jpg)
 ***
 **Birch Forest**
