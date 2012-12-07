@@ -4,13 +4,25 @@ Here's a comprehensive list of the 28 biomes ExtrabiomesXL adds to Minecraft in 
 
 Cold and dry mountainous rocky region, scattered fir trees. Extremely snowy.
 
-![Alpine biome](http://i.imgur.com/be2FYl.jpg)
+<br>Ground Cover: Stone
+<br>Trees: Fir
+<br>Plants:
+<br>Fauna:
+<br>Temperature:
+<br>Humidity:
+
+<br>![Alpine biome](http://i.imgur.com/be2FYl.jpg)
 ***
 **Autumn Woods**
 
 Mostly flat terrain with some mountains of varying height, exclusive brown, orange, purple and yellow trees of small and large sizes. Climate is the same as that of Minecraft's forest. Mushrooms and wolves are scattered about.
 
-![Autumn Woods biome](http://i.imgur.com/0mfVcl.jpg)
+<br>Ground Cover: Grass
+<br>Trees: Oak, Purple Autumn, Brown Autumn, Orange Autumn, Yellow Autumn
+<br>Plants:
+<br>Temperature: Normal
+<br>Humidity: Normal
+<br>![Autumn Woods biome](http://i.imgur.com/0mfVcl.jpg)
 ***
 **Birch Forest**
 
@@ -28,13 +40,27 @@ Minecraft's jungle in the mountains.
 
 Hilly forests. Wolves love it.
 
-![Forested hills biome](http://i.imgur.com/bc0Azl.jpg)
+<br>Ground Cover: Grass
+<br>Trees: Small Oak, Large Oak
+<br>Plants: Tall Grass, Rose, Dandelion
+<br>Fauna: Cow, Wolf
+<br>Temperature: Normal
+<br>Humidity: Normal
+
+<br>![Forested hills biome](http://i.imgur.com/bc0Azl.jpg)
 ***
 **Forested Island**
 
 Scattered forested islands. Wolves enjoy the swimming.
 
-![Forested Island biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/ForestedIsland-1.png)
+<br>Ground Cover: Grass
+<br>Trees: Large Oak, Small Oak
+<br>Plants: Tall Grass, Rose, Dandelion, Toad Stool
+<br>Fauna: Wolves
+<br>Temperature: Normal
+<br>Humidity: Normal
+
+<br>![Forested Island biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/ForestedIsland-1.png)
 ***
 **Glacier**
 
@@ -52,7 +78,14 @@ Green highlands. White and orange flowers thrive.
 
 Taller greener swamps. Leaves pile up creating the perfect environment for mushrooms, hydrangeas and cattails.
 
-![Green Swamp biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/GreenSwamp.png)
+<br>Ground Cover: Grass
+<br>Trees: Oak
+<br>Plants:
+<br>Fauna:
+<br>Temperature: Normal 
+<br>Humidity: Damp
+
+<br>![Green Swamp biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/GreenSwamp.png)
 ***
 **Ice Wasteland**
 
@@ -75,7 +108,14 @@ Flat green terrain, packed with tall grass and various flowers.
 
 Mildly varied lush terrain. Ocelots and Chickens abound. Quicksand makes travel at night perilous.
 
-![Mini Jungle biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/MiniJungle.png)
+<br>Ground Cover: Grass, Quicksand
+<br>Trees: Large Oak, Small Oak
+<br>Plants: Grass, Rose, Dandelion, Fern, Vine, Lily Pad
+<br>Fauna: Pig
+<br>Temperature: Warm
+<br>Humidity: Damp
+
+<br>![Mini Jungle biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/MiniJungle.png)
 ***
 **Mountain Desert**
 
@@ -93,7 +133,14 @@ Mountainous red badlands.
 
 Minecraft's taiga in the mountains.
 
-![Mountain Taiga biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/MountainTaiga2.png)
+<br>Ground Cover: Snow, Grass
+<br>Trees: Spruce
+<br>Plants:
+<br>Fauna:
+<br>Temperature: Icy
+<br>Humidity: Normal
+
+<br>![Mountain Taiga biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/MountainTaiga2.png)
 ***
 **Pine Forest**
 
@@ -117,7 +164,14 @@ Smooth mountains featuring towering redwood trees.
 
 Warm, humdid, green redwood forests.
 
-![Lush Redwood biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/LushRedwood.png)
+<br>Ground Cover: Grass
+<br>Trees: Redwood, Fir
+<br>Plants: Rose, Dandelion, Fern
+<br>Fauna: Pig
+<br>Temperature: Normal
+<br>Humidity: Damp
+
+<br>![Lush Redwood biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/LushRedwood.png)
 ***
 **Savanna**
 
@@ -141,7 +195,14 @@ Cold snowy forests.
 
 Cold, yet lush, forests.
 
-![Snowy Rainforest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/SnowyRainforest.png)
+<br>Ground Cover: Snow, Grass
+<br>Trees: Fir
+<br>Plants: Grasses, Dandelion, Toadstool
+<br>Fauna: Cow
+<br>Temperature: Cold
+<br>Humidity: Damp
+
+<br>![Snowy Rainforest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/SnowyRainforest.png)
 ***
 **Temperate Rainforest**
 
@@ -151,15 +212,29 @@ Modelled after Vancouver, massive fir trees everywhere.
 ***
 **Tundra**
 
-Designed to resemble the tundra from Minecraft beta 1.7.3-, no foliage or animals whatsoever.
+Designed to resemble the tundra from Minecraft beta 1.7.3.
 
-![Tundra biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Tundra.png)
+<br>Ground Cover: Snow, Grass
+<br>Trees: Small Oak
+<br>Plants: None
+<br>Fauna: Pig, Chicken
+<br>Temperature: Icy
+<br>Humidity: Arid
+
+<br>![Tundra biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Tundra.png)
 ***
 **Wasteland**
 
 Dry blighted land covered in dry cracked sand with brown murky water.
 
-![Wasteland biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Wasteland.png)
+<br>Ground Cover: Cracked Sand
+<br>Trees: None
+<br>Plants: Dead Grass
+<br>Fauna: None
+<br>Temperature: Hot
+<br>Humidity: Arid
+
+<br>![Wasteland biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Wasteland.png)
 ***
 **Woodlands**
 
