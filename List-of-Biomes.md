@@ -6,10 +6,10 @@ Cold and dry mountainous rocky region, scattered fir trees. Extremely snowy.
 
 <br>Ground Cover: Snow, Stone
 <br>Trees: Fir
-<br>Plants:
-<br>Fauna:
-<br>Temperature:
-<br>Humidity:
+<br>Plants: None
+<br>Fauna: Chicken, Cow
+<br>Temperature: Icy
+<br>Humidity: Arid
 
 <br>![Alpine biome](http://i.imgur.com/be2FYl.jpg)
 ***
@@ -19,8 +19,8 @@ Mostly flat terrain with some mountains of varying height, exclusive brown, oran
 
 <br>Ground Cover: Grass
 <br>Trees: Oak, Purple Autumn, Brown Autumn, Orange Autumn, Yellow Autumn
-<br>Plants:
-<br>Fauna:
+<br>Plants: Grass, Rose, Dandelion, Toad Stool, Autumn Shrub, Mushrooms
+<br>Fauna: Cow, Sheep, Chicken
 <br>Temperature: Normal
 <br>Humidity: Normal
 
@@ -30,20 +30,34 @@ Mostly flat terrain with some mountains of varying height, exclusive brown, oran
 
 Temperate, moderately humid flat areas, with occasional hills. Birch trees thrive.
 
-![Birch Forest biome](http://i.imgur.com/h03Jql.jpg)
+<br>Ground Cover: Grass
+<br>Trees: Birch
+<br>Plants: Grass, Dandelion, Rose
+<br>Fauna: Cow, Sheep, Chicken, Pig
+<br>Temperature: Normal
+<br>Humidity: Normal
+
+<br>![Birch Forest biome](http://i.imgur.com/h03Jql.jpg)
 ***
 **Extreme Jungle**
 
 Minecraft's jungle in the mountains.
 
-![Extreme Jungle biome](http://i.imgur.com/PKN1dl.jpg)
+<br>Ground Cover: Grass
+<br>Trees: Jungle, Oak
+<br>Plants: Bush, Grass, Dandelion, Rose, Cocoa, Vine, Fern
+<br>Fauna: Ocelot, Sheep, Pig
+<br>Temperature: Warm
+<br>Humidity: Damp
+
+<br>![Extreme Jungle biome](http://i.imgur.com/PKN1dl.jpg)
 ***
 **Forested Hills**
 
 Hilly forests. Wolves love it.
 
 <br>Ground Cover: Grass
-<br>Trees: Small Oak, Large Oak
+<br>Trees: Oak
 <br>Plants: Tall Grass, Rose, Dandelion
 <br>Fauna: Cow, Wolf
 <br>Temperature: Normal
@@ -56,7 +70,7 @@ Hilly forests. Wolves love it.
 Scattered forested islands. Wolves enjoy the swimming.
 
 <br>Ground Cover: Grass
-<br>Trees: Large Oak, Small Oak
+<br>Trees: Oak
 <br>Plants: Tall Grass, Rose, Dandelion, Toad Stool
 <br>Fauna: Wolves
 <br>Temperature: Normal
@@ -68,13 +82,27 @@ Scattered forested islands. Wolves enjoy the swimming.
 
 Lifeless massive ice mountains.
 
-![Glacier biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Glacier.png)
+<br>Ground Cover: Snow, Ice
+<br>Trees: None
+<br>Plants: None
+<br>Fauna: None
+<br>Temperature: Icy
+<br>Humidity: Arid
+
+<br>![Glacier biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Glacier.png)
 ***
 **Green Hills**
 
 Green highlands. White and orange flowers thrive.
 
-![Green Hills biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/GreenHills.png)
+<br>Ground Cover: Grass
+<br>Trees: Oak
+<br>Plants: Grass, Orange Flower, White Flower, Dandelion, Rose
+<br>Fauna: Sheep, Pig, Chicken
+<br>Temperature: Normal
+<br>Humidity: Damp
+
+<br>![Green Hills biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/GreenHills.png)
 ***
 **Green Swamplands**
 
@@ -82,8 +110,8 @@ Taller greener swamps. Leaves pile up creating the perfect environment for mushr
 
 <br>Ground Cover: Grass
 <br>Trees: Oak
-<br>Plants:
-<br>Fauna:
+<br>Plants: Hydrangea, Cattail, Mushroom, Vine, Lily Pads, Leaf Pile
+<br>Fauna: Sheep, Chicken, Cow
 <br>Temperature: Normal 
 <br>Humidity: Damp
 
@@ -92,19 +120,41 @@ Taller greener swamps. Leaves pile up creating the perfect environment for mushr
 **Ice Wasteland**
 
 Flat barren snow fields. Used by Irvin Kershner in 1979 to film the Battle of Hoth.
-![Ice Wasteland biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/IceWasteland.png)
+
+<br>Ground Cover: Thick Snow
+<br>Trees: None
+<br>Plants: None
+<br>Fauna: None
+<br>Temperature: Icy
+<br>Humidity: Arid
+
+<br>![Ice Wasteland biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/IceWasteland.png)
 ***
 **Marsh**
 
 Deep grassy wetlands.
 
-![Marsh biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Marsh.png)
+<br>Ground Cover: Grass, Water
+<br>Trees: None
+<br>Plants: Grass, Dandelion, Rose
+<br>Fauna: Sheep
+<br>Temperature: Normal
+<br>Humidity: Damp
+
+<br>![Marsh biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Marsh.png)
 ***
 **Meadow**
 
 Flat green terrain, packed with tall grass and various flowers.
 
-![Meadow biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Meadow.png)
+<br>Ground Cover: Grass
+<br>Trees: Oak
+<br>Plants: Grass, Rose, Dandelion
+<br>Fauna: Sheep, Pig, Chicken
+<br>Temperature: Normal
+<br>Humidity: Normal
+
+<br>![Meadow biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Meadow.png)
 ***
 **Mini Jungle**
 
@@ -123,13 +173,27 @@ Mildly varied lush terrain. Ocelots and Chickens abound. Quicksand makes travel 
 
 Lifeless desert hghlands.
 
-![Mountainous Desert biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/MountainDesert.png)
+<br>Ground Cover: Sand
+<br>Trees: None
+<br>Plants: Cactus
+<br>Fauna: None
+<br>Temperature: Hot
+<br>Humidity: Arid
+
+<br>![Mountainous Desert biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/MountainDesert.png)
 ***
 **Mountain Ridge**
 
 Mountainous red badlands.
 
-![Mountain Ridge biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/MountainRidge.png)
+<br>Ground Cover: Red Rock
+<br>Trees: None
+<br>Plants: Brown Grass
+<br>Fauna: None
+<br>Temperature: Hot
+<br>Humidity: Arid
+
+<br>![Mountain Ridge biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/MountainRidge.png)
 ***
 **Mountain Taiga**
 
@@ -148,19 +212,40 @@ Minecraft's taiga in the mountains.
 
 Designed to resemble the taiga biome of Minecraft beta 1.8.
 
-![Pine Forest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/PineForest2.png)
+<br>Ground Cover: Grass
+<br>Trees: Spruce
+<br>Plants: Grass, Dandelion, Rose
+<br>Fauna: Cow, Sheep, Chicken
+<br>Temperature: Normal
+<br>Humidity: Normal
+
+<br>![Pine Forest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/PineForest2.png)
 ***
 **Rainforest**
 
 Mountainous warm humid forests.
 
-![Rainforest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Rainforest.png)
+<br>Ground Cover: Grass
+<br>Trees: Oak
+<br>Plants: Grass, Fern, Dandelion, Rose
+<br>Fauna: Sheep
+<br>Temperature: Normal
+<br>Humidity: Damp
+
+<br>![Rainforest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Rainforest.png)
 ***
 **Redwood Forest**
 
 Smooth mountains featuring towering redwood trees.
 
-![Redwood Forest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Redwood2.png)
+<br>Ground Cover: Grass
+<br>Trees: Redwood
+<br>Plants: Grass, Dandelion, Rose, Fern
+<br>Fauna: Sheep, Pig, Chickene
+<br>Temperature: Normal
+<br>Humidity: Damp
+
+<br>![Redwood Forest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Redwood2.png)
 ***
 **Redwood Lush**
 
@@ -179,19 +264,40 @@ Warm, humdid, green redwood forests.
 
 Very flat grassy desert. Acacia trees dot the landscape.
 
-![Savanna biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Savanna.png)
+<br>Ground Cover: Grass
+<br>Trees: Acacia
+<br>Plants: Grass, Purple Flower
+<br>Fauna: Sheep, Chicken, Cow
+<br>Temperature: Hot
+<br>Humidity: Arid
+
+<br>![Savanna biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Savanna.png)
 ***
 **Shrubland**
 
 Flatish green terrain with the occasional bush.
 
-![Shrubland biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Shrubland.png)
+<br>Ground Cover: Grass
+<br>Trees: None
+<br>Plants: Grass, Bush, Dandelion, Rose
+<br>Fauna: Chicken, Sheep
+<br>Temperature: Normal
+<br>Humidity: Normal
+
+<br>![Shrubland biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Shrubland.png)
 ***
 **Snow Forest**
 
 Cold snowy forests.
 
-![Snow Forest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/SnowForest.png)
+<br>Ground Cover: Snow, Grass
+<br>Trees: Oak
+<br>Plants: Grass, Dandelion, Rose
+<br>Fauna: Cow, Sheep
+<br>Temperature: Cold
+<br>Humidity: Normal
+
+<br>![Snow Forest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/SnowForest.png)
 ***
 **Snowy Rainforest**
 
@@ -210,7 +316,14 @@ Cold, yet lush, forests.
 
 Modelled after Vancouver, massive fir trees everywhere.
 
-![Temperate Rainforest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/TemperateRainforest.png)
+<br>Ground Cover: Grass
+<br>Trees: Fir
+<br>Plants: Grass, Fern, Toad Stool, Mushrooms
+<br>Fauna: Cow
+<br>Temperature: Normal
+<br>Humidity: Damp
+
+<br>![Temperate Rainforest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/TemperateRainforest.png)
 ***
 **Tundra**
 
@@ -242,4 +355,11 @@ Dry blighted land covered in dry cracked sand with brown murky water.
 
 Nice peaceful forests.
 
-![Woodland biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Woodlands.png)
+<br>Ground Cover: Grass
+<br>Trees: Oak
+<br>Plants: Grass, Leaf Piles
+<br>Fauna: Sheep, Chicken, Cow
+<br>Temperature: Normal
+<br>Humidity: Normal
+
+<br>![Woodland biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Woodlands.png)
