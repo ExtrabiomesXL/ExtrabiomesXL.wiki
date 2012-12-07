@@ -4,7 +4,7 @@ Here's a comprehensive list of the 28 biomes ExtrabiomesXL adds to Minecraft in 
 
 Cold and dry mountainous rocky region, scattered fir trees. Extremely snowy.
 
-<br>Ground Cover: Stone
+<br>Ground Cover: Snow, Stone
 <br>Trees: Fir
 <br>Plants:
 <br>Fauna:
