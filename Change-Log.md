@@ -1,20 +1,13 @@
-In Progress
+3.5.0
 -----
-*(unreleased)*
 - Added Italian localization by Frantisek_Markov (MisterFiber)
 - Added OreDictionary recipe for IC2 tree taps
 - Changed default blockIds to conform to new Forge partitioning of 4096 blockID space. New defaults are:
   * Terrain blocks begin at 255 and descend. Currently this consumes ids 255 and 254.
   * Other blocks begin at 2200 and ascend. Currently 2200 thru 2223 are in use.
-
-*(released as 3.5.3)*
 - Internal changes to ease adding new content
 - Fixed config bug from 3.5.2 that cause vanilla biomes to be disabled. (thanks, @Unfocused!)
-
-*(released as 3.5.2)*
 - Added support for Minecraft Forge's new config file directives. (Forge 6.4.1.404 and later required.)
-
-*(released as 3.5.1)*
 - Fixed saplings so they replace soil with sand when growing trees while rooted in forestry humus.
 - Fixed strange oak/spruce hybrids appearing in the autumn woods biome.
 - Added cactus paste item ( **Note texture pack authors:** new texture at index 111)
