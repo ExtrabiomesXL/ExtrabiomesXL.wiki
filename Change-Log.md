@@ -1,6 +1,8 @@
 In Progress
 -----
 *(unreleased)*
+- Added Italian localization by Frantisek_Markov (MisterFiber)
+- Added OreDictionary recipe for IC2 tree taps
 - Changed default blockIds to conform to new Forge partitioning of 4096 blockID space. New defaults are:
   * Terrain blocks begin at 255 and descend. Currently this consumes ids 255 and 254.
   * Other blocks begin at 2200 and ascend. Currently 2200 thru 2223 are in use.
