@@ -1,4 +1,4 @@
-3.5.0
+3.6.0
 -----
 - Added Italian localization by Frantisek_Markov (MisterFiber)
 - Added OreDictionary recipe for IC2 tree taps
