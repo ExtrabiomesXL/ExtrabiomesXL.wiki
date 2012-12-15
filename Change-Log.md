@@ -1,3 +1,8 @@
+3.6.0a
+-----
+- Added Russian localization by panam4ik
+- Fixed bug that caused RedRock to get the wrong blockID
+
 3.6.0
 -----
 - Added Italian localization by Frantisek_Markov (MisterFiber)
