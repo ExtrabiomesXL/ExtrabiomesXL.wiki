@@ -40,4 +40,14 @@ Use these banners in your forum signature to support the mod!
 
     [url="http://www.minecraftforum.net/topic/1090288-"][img]http://pwebg.com/Minecraft/EBXL/iceEBXLBanner.png[/img][/url]
 
+### By oElkien
+
+![ExtrabiomesXL](http://i.imgur.com/UUE7d.png)
+
+    [url="http://www.minecraftforum.net/topic/1090288-"][img]http://i.imgur.com/UUE7d.png[/img][/url]
+
+![ExtrabiomesXL](http://i.imgur.com/VVISr.png)
+
+    [url="http://www.minecraftforum.net/topic/1090288-"][img]http://i.imgur.com/VVISr.png[/img][/url]
+
 _Please feel free to add your banner to the list above!_
