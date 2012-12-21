@@ -1,3 +1,7 @@
+3.7.0
+-----
+- Updated to Minecraft 1.4.6
+
 3.6.0a
 -----
 - Added Russian localization by panam4ik
