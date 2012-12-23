@@ -1,5 +1,6 @@
 **Please note that all ExtrabiomesXL profit goes to MisterFiber and MisterFiber only. ScottKillen has specifically requested to not make any profit from ExtrabiomesXL.**
 
+* **James:** $25.00
 * **KaciFox:** $25.00
 * **redwaller66:** $20.00
 * **voythas:** $15.00
