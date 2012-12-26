@@ -1,8 +1,10 @@
 The following texture packs provide support for ExtrabiomesXL:
 
 ## 16x
-* [Dandelion] (http://www.minecraftforum.net/topic/1520670-) by Steelfeathers
-* [Painterly Pack] (http://painterlypack.net/) by Rhodox & Friends
+* [Dandelion](http://www.minecraftforum.net/topic/1520670-) by Steelfeathers
+* [Isabella II: FTB Edition](http://forum.feed-the-beast.com/threads/16x-w-i-p-isabella-ii-ftb-edition.1379/) by bonemouse, MrAndrew420, et al
+* [Maxpack Support](https://dl.dropbox.com/u/67036420/extrabiomes.png) by ezradavid for [Maxpack](http://www.minecraftforum.net/topic/867707-)
+* [Painterly Pack](http://painterlypack.net/) by Rhodox & Friends
 * [Postercraft Support](https://dl.dropbox.com/u/33840663/Minecraft/Texture%20Packs/Postercraft%20Mod%20Support/Postercraft%20-%20ExtraBiomesXL.zip) by BlackViper for [Postercraft](http://www.planetminecraft.com/texture_pack/minecraft-poster/)
 * [Smoothic Support](http://www.mediafire.com/?8m4jv5sn42oe0ki) by Smoothic for [Smoothic](http://www.planetminecraft.com/texture_pack/smoothic/)
 * [Soartex Fanver](http://www.minecraftforum.net/topic/824150-) by SoartexFanver
@@ -10,13 +12,15 @@ The following texture packs provide support for ExtrabiomesXL:
 (http://www.planetminecraft.com/texture_pack/tiny-pixels-addons/) by Vova Gendel for [Tiny Pixels](http://www.planetminecraft.com/texture_pack/8x-100-tiny-pixels-by-leostereo/)
 
 ## 32x
-* [Johnsmith support](http://www.minecraftforum.net/topic/26727-johnsmith-texture-pack-v97-32x-142/page__st__5040#entry19099667) by Baleur for [Johnsmith](http://www.minecraftforum.net/topic/26727-)
+* [JohnSmith support](http://www.minecraftforum.net/topic/26727-johnsmith-texture-pack-v97-32x-142/page__st__5040#entry19099667) by Baleur for [JohnSmith](http://www.minecraftforum.net/topic/26727-)
+* [JohnSmith Technician's Remix](http://jstr.weebly.com/) by JohnSmith, Glowstrontium, et al
 * [Summerfields support](http://www.mediafire.com/?bwi18dic4iwbuhu) by CuddleWoozle for [Summerfields](http://www.minecraftforum.net/topic/424521-)
 
 ## 64x
 * [Nobody's Pack](http://www.minecraftforum.net/topic/1470103-) by DarkSirNobody
 
 ## Multiple Resolutions
+* [NP Texture Pack](http://minecrafthdtexture.com) by Nuttyprot
 * [Sphax BDCraft support](http://bdcraft.net/forum/128x64x-extrabiomesxl-v212) by HanFox and Cybermaxke for [Sphax BDCraft](http://bdcraft.net/)
 
 _Please feel free to add your pack to the list above!_
