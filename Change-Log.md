@@ -1,3 +1,9 @@
+3.8.0
+-----
+- Updated code to use names from MCP for Minecraft 1.4.7
+- Added @MysteriousAges fix so that logs go into the correct Forestry backpack
+- Renamed White and Orange flowers per suggestions from [@Morvelaira](https://twitter.com/morvelaira)
+
 3.7.0a
 -----
 - Fixed the Forestry API problem
