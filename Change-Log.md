@@ -2,7 +2,7 @@
 -----
 - Added fix for the Buildcraft oil generation error by @Denney
 - Added forestry sapling fix by @SirSengir
-- Added Itailian transaltion update by @Frantisek-Markov
+- Added Itailian translation update by @Frantisek-Markov
 
 3.8.0
 -----
