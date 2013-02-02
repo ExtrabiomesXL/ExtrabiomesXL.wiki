@@ -1,3 +1,9 @@
+3.9.0
+-----
+- Added fix for the Buildcraft oil generation error by @Denney
+- Added forestry sapling fix by @SirSengir
+- Added Itailian transaltion update by @Frantisek-Markov
+
 3.8.0
 -----
 - Updated code to use names from MCP for Minecraft 1.4.7
