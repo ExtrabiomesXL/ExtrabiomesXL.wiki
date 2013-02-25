@@ -18,6 +18,7 @@ The following texture packs provide support for ExtrabiomesXL:
 
 ## 64x
 * [Nobody's Pack](http://www.minecraftforum.net/topic/1470103-) by DarkSirNobody
+* [T42](http://minecraft.nitrousbutterfly.com/) by tpelham42
 
 ## Multiple Resolutions
 * [NP Texture Pack](http://minecrafthdtexture.com) by Nuttyprot
