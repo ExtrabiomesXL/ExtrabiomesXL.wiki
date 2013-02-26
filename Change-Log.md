@@ -1,3 +1,7 @@
+3.10.0
+-----
+- Merged marsh gen fix by @bolte-17
+
 3.9.0
 -----
 - Added fix for the Buildcraft oil generation error by @Denney
