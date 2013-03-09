@@ -1,3 +1,9 @@
+3.11.0
+-----
+- Fixed trees growing and eating blocks that are not supposed to be replaced by leaves.
+- Changed carpenter recipe to use red cobble + water = clay instead of redrock. (by @bolte-17)
+- Added decoration section to config file. (by @allaryin)
+
 3.10.0
 -----
 - Merged marsh gen fix by @bolte-17
