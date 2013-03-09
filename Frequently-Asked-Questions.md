@@ -3,6 +3,7 @@
 ### [How do I control the growth of cracked sand?](#crackedsand)
 ### [How do I control where villages spawn?](#villagespawn)
 ### [How do I control which biomes are used in terrain generation?](#biomecontrol)
+### [How do I control how many decorations spawn?](#decorations)
 ### [Can all vanilla biomes be disabled?](#disableall)
 ### [Why do some vanilla biomes appear even when I disable them?](#stubbornbiomes)
 ### [How do I properly install Minecraft Forge?](#forgeinstall)
@@ -35,6 +36,13 @@ ExtrabiomesXL doesn't generate any terrain. Instead, ExtrabiomesXL informs Minec
 <p>In the 'biome' section of the config file (.minecraft/config/extrabiomes/extrabiomes.cfg) adjust the following settings:
 * 'biome'_.enablegeneration_: Set this to true or false to let Minecraft know whether you want it to use a biome when generating the overworld. These settings shape Minecraft's biome vocabulary.
 * _vanilla._'biome'_.enablegeneration_: This is the same as above, only for the biomes that come with the game. These settings tell Minecraft whether it should forget what it knows.
+
+<a name="decorations></a>
+## How do I control how many decorations spawn?
+Decorations are things like flowers and tall grass and mushrooms and trees. Different biomes spawn different decorations, and different amounts of them. You can change the per-chunk density of individual decorations in the config file:
+<p>In the 'decoration' section of the config file (.minecraft/config/extrabiomes/extrabiomes.cfg):
+* 'biome'.'decoration': Set this to the maximum number of the decoration in question that should be allowed to spawn in the given biome. Set it to 0 to disable a decoration.
+For example, _alpine.flowers_ is set to 0 by default. To enable occasional flower spawns in Alpine biomes, you might set this to 1 or 2. Similarly, _redwoodforest.trees_ defaults to 17. You may want to thin things out a bit by setting it to 10.
 
 <a name="disableall"></a>
 ## Can all vanilla biomes be disabled?
