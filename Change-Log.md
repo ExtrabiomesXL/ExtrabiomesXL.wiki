@@ -1,3 +1,7 @@
+3.12.0
+-----
+- Updated to Minecraft 1.5.1
+
 3.11.0
 -----
 - Fixed trees growing and eating blocks that are not supposed to be replaced by leaves.
