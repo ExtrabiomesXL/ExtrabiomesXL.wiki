@@ -1,3 +1,8 @@
+3.12.1
+-----
+- Fixed server crash
+- Corrected incorrect MC version in mcmod.info
+
 3.12.0
 -----
 - Updated to Minecraft 1.5.1
