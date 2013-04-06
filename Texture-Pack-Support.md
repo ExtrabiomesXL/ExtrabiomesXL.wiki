@@ -11,6 +11,7 @@ The following texture packs provide support for ExtrabiomesXL:
 * [Tiny Pixels Support]
 (http://www.planetminecraft.com/texture_pack/tiny-pixels-addons/) by Vova Gendel for [Tiny Pixels](http://www.planetminecraft.com/texture_pack/8x-100-tiny-pixels-by-leostereo/)
 * [CloudCraft](http://www.planetminecraft.com/texture_pack/cloudcraft-132-16x/) by Lucky Fox
+* [Sanity](http://goo.gl/MNJLF) by Alvoria
 
 ## 32x
 * [JohnSmith support](http://www.minecraftforum.net/topic/26727-johnsmith-texture-pack-v97-32x-142/page__st__5040#entry19099667) by Baleur for [JohnSmith](http://www.minecraftforum.net/topic/26727-)
