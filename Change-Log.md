@@ -1,6 +1,6 @@
 3.12.2
 -----
-- Fixed being unable to craft recipes with certain wood types.
+- Fixed being unable to craft recipes with certain wood types (by @ExterminatorJeff)
 - Added Simplified Chinese translation by @crafteverywhere
 
 3.12.1
