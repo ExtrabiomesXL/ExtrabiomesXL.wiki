@@ -1,3 +1,10 @@
+3.13.0
+-----
+- Added config entry to reduce fir and redwood leaf sapling drop count (by @ExterminatorJeff and @MisterFiber)
+- Updated Forestry API (by @SirSengir)
+- Fixed incorrect autumn sapling textures (by @ExterminatorJeff)
+- Added Spanish localizations by [JulioTranslations](http://www.minecraftforum.net/user/2089928-)
+
 3.12.2
 -----
 - Fixed being unable to craft recipes with certain wood types (by @ExterminatorJeff)
