@@ -1,3 +1,7 @@
+3.13.1
+-----
+- Updated to Minecraft 1.5.2
+
 3.13.0
 -----
 - Added config entry to reduce fir and redwood leaf sapling drop count (by @ExterminatorJeff and @MisterFiber)
