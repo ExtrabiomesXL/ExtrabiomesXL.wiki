@@ -1,3 +1,8 @@
+3.13.2 for Minecraft 1.5.2
+-----
+- Fixes for a change to the ItemStack API that has been affecting some recipes thanks to JLBShecky
+- IMC (Inter Mod Communication)support for Treecapacitor thanks to bspkrs
+
 3.13.1
 -----
 - Updated to Minecraft 1.5.2
