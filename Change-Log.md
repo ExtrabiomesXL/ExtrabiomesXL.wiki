@@ -6,7 +6,7 @@
 
 3.13.3 for Minecraft 1.5.2
 -----
-- Bug Fixes (By JLBShecky)
+- NEI compatibility fixes (By JLBShecky)
 
 3.13.2 for Minecraft 1.5.2
 -----
