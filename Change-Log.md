@@ -1,7 +1,17 @@
+3.13.4 for Minecraft 1.5.2
+-----
+- Further fixes to the Itemstack API for inter mod compatibility. (By JLBShecky)
+- NEI/NEI_plugins/Forestry compatibility patch to ensure that NEI plugins show ferment recipies both when you view all fermenter recipes and when you view ExtraBiomesXL sapling uses. (By JLBShecky)
+- Now compatible with Industrial Craft 2 1.115.301 and newer. (All ExtraBiomesXL biomes now give their biome bonuses to IC2 Crops again.) (By JLBShecky)
+
+3.13.3 for Minecraft 1.5.2
+-----
+- Bug Fixes (By JLBShecky)
+
 3.13.2 for Minecraft 1.5.2
 -----
-- Fixes for a change to the ItemStack API that has been affecting some recipes thanks to JLBShecky
-- IMC (Inter Mod Communication)support for Treecapacitor thanks to bspkrs
+- Fixes for a change to the ItemStack API that has been affecting some recipes (by JLBShecky)
+- IMC (Inter Mod Communication)support for Treecapacitor (By bspkrs)
 
 3.13.1
 -----
