@@ -21,7 +21,7 @@ The following texture packs provide support for ExtrabiomesXL:
 * [Nobody's Pack](http://www.minecraftforum.net/topic/1470103-) by DarkSirNobody
 * [Soartex Fanver](http://www.minecraftforum.net/topic/824150-) by SoartexFanver
 * [T42](http://minecraft.nitrousbutterfly.com/) by tpelham42
-* [Zedercraft Texturepack] (http://www.minecraftforum.net/topic/1739236-64x-152snapshot-13w21a-zedercraft-texturepack-now-with-aether-2-support/) by Zeder95
+* [Zedercraft] (http://www.minecraftforum.net/topic/1739236-64x-152snapshot-13w21a-zedercraft-texturepack-now-with-aether-2-support/) by Zeder95
 
 ## Multiple Resolutions
 * [NP Texture Pack](http://minecrafthdtexture.com) by Nuttyprot
