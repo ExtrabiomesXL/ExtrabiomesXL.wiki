@@ -60,7 +60,7 @@ Biome Color: 2c4205
 
 Hilly forests. Wolves love it.
 
-
+Biome Color: 3BB61E
 <br>Ground Cover: Grass
 <br>Trees: Oak
 <br>Plants: Tall Grass, Rose, Dandelion
@@ -158,6 +158,7 @@ Biome Color: 0000ff
 
 Flat green terrain, packed with tall grass and various flowers.
 
+Biome Color: 1ABF00
 <br>Ground Cover: Grass
 <br>Trees: Oak
 <br>Plants: Grass, Rose, Dandelion
