@@ -18,6 +18,7 @@ Biome Color: 8DACC4
 
 Mostly flat terrain with some mountains of varying height, exclusive brown, orange, purple and yellow trees of small and large sizes. Climate is the same as that of Minecraft's forest. Mushrooms and wolves are scattered about.
 
+Biome Color: F29C11
 <br>Ground Cover: Grass
 <br>Trees: Oak, Purple Autumn, Brown Autumn, Orange Autumn, Yellow Autumn
 <br>Plants: Grass, Rose, Dandelion, Toad Stool, Autumn Shrub, Mushrooms
@@ -31,6 +32,7 @@ Mostly flat terrain with some mountains of varying height, exclusive brown, oran
 
 Temperate, moderately humid flat areas, with occasional hills. Birch trees thrive.
 
+Biome Color: 62BF6C
 <br>Ground Cover: Grass
 <br>Trees: Birch
 <br>Plants: Grass, Dandelion, Rose
@@ -44,6 +46,7 @@ Temperate, moderately humid flat areas, with occasional hills. Birch trees thriv
 
 Minecraft's jungle in the mountains.
 
+Biome Color: 2c4205
 <br>Ground Cover: Grass
 <br>Trees: Jungle, Oak
 <br>Plants: Bush, Grass, Dandelion, Rose, Cocoa, Vine, Fern
@@ -56,6 +59,7 @@ Minecraft's jungle in the mountains.
 **Forested Hills**
 
 Hilly forests. Wolves love it.
+
 
 <br>Ground Cover: Grass
 <br>Trees: Oak
@@ -70,6 +74,7 @@ Hilly forests. Wolves love it.
 
 Scattered forested islands. Wolves enjoy the swimming.
 
+Biome Color: 62BF6C
 <br>Ground Cover: Grass
 <br>Trees: Oak
 <br>Plants: Tall Grass, Rose, Dandelion, Toad Stool
@@ -83,6 +88,7 @@ Scattered forested islands. Wolves enjoy the swimming.
 
 Lifeless massive ice mountains.
 
+Biome Color: 77A696
 <br>Ground Cover: Snow, Ice
 <br>Trees: None
 <br>Plants: None
@@ -96,6 +102,7 @@ Lifeless massive ice mountains.
 
 Green highlands. White and orange flowers thrive.
 
+Biome Color: 68C474
 <br>Ground Cover: Grass
 <br>Trees: Oak
 <br>Plants: Grass, Orange Flower, White Flower, Dandelion, Rose
@@ -109,6 +116,7 @@ Green highlands. White and orange flowers thrive.
 
 Taller greener swamps. Leaves pile up creating the perfect environment for mushrooms, hydrangeas and cattails.
 
+Biome Color: 68C474
 <br>Ground Cover: Grass
 <br>Trees: Oak
 <br>Plants: Hydrangea, Cattail, Mushroom, Vine, Lily Pads, Leaf Pile
@@ -122,6 +130,7 @@ Taller greener swamps. Leaves pile up creating the perfect environment for mushr
 
 Flat barren snow fields. Used by Irvin Kershner in 1979 to film the Battle of Hoth.
 
+Biome Color: 7DA0B5
 <br>Ground Cover: Thick Snow
 <br>Trees: None
 <br>Plants: None
@@ -135,6 +144,7 @@ Flat barren snow fields. Used by Irvin Kershner in 1979 to film the Battle of Ho
 
 Deep grassy wetlands.
 
+Biome Color: 0000ff
 <br>Ground Cover: Grass, Water
 <br>Trees: None
 <br>Plants: Grass, Dandelion, Rose
@@ -161,6 +171,7 @@ Flat green terrain, packed with tall grass and various flowers.
 
 Mildly varied lush terrain. Ocelots and Chickens abound. Quicksand makes travel at night perilous.
 
+Biome Color: 41D923
 <br>Ground Cover: Grass, Quicksand
 <br>Trees: Large Oak, Small Oak
 <br>Plants: Grass, Rose, Dandelion, Fern, Vine, Lily Pad
@@ -172,8 +183,9 @@ Mildly varied lush terrain. Ocelots and Chickens abound. Quicksand makes travel 
 ***
 **Mountain Desert**
 
-Lifeless desert hghlands.
+Desert highlands.
 
+Biome Color: FA9418
 <br>Ground Cover: Sand
 <br>Trees: None
 <br>Plants: Cactus
@@ -187,6 +199,7 @@ Lifeless desert hghlands.
 
 Mountainous red badlands.
 
+Biome Color: C4722F
 <br>Ground Cover: Red Rock
 <br>Trees: None
 <br>Plants: Brown Grass
@@ -200,6 +213,7 @@ Mountainous red badlands.
 
 Minecraft's taiga in the mountains.
 
+Biome Color: B6659
 <br>Ground Cover: Snow, Grass
 <br>Trees: Spruce
 <br>Plants:
@@ -213,6 +227,7 @@ Minecraft's taiga in the mountains.
 
 Designed to resemble the taiga biome of Minecraft beta 1.8.
 
+Biome Color: 469C7E
 <br>Ground Cover: Grass
 <br>Trees: Spruce
 <br>Plants: Grass, Dandelion, Rose
@@ -226,6 +241,7 @@ Designed to resemble the taiga biome of Minecraft beta 1.8.
 
 Mountainous warm humid forests.
 
+Biome Color: 0BD626
 <br>Ground Cover: Grass
 <br>Trees: Oak
 <br>Plants: Grass, Fern, Dandelion, Rose
@@ -239,6 +255,7 @@ Mountainous warm humid forests.
 
 Smooth mountains featuring towering redwood trees.
 
+Biome Color: 0BD626
 <br>Ground Cover: Grass
 <br>Trees: Redwood
 <br>Plants: Grass, Dandelion, Rose, Fern
@@ -252,6 +269,7 @@ Smooth mountains featuring towering redwood trees.
 
 Warm, humdid, green redwood forests.
 
+Biome Color: 4AC758
 <br>Ground Cover: Grass
 <br>Trees: Redwood, Fir
 <br>Plants: Rose, Dandelion, Fern
@@ -265,6 +283,7 @@ Warm, humdid, green redwood forests.
 
 Very flat grassy desert. Acacia trees dot the landscape.
 
+Biome Color: BFA243
 <br>Ground Cover: Grass
 <br>Trees: Acacia
 <br>Plants: Grass, Purple Flower
@@ -278,6 +297,7 @@ Very flat grassy desert. Acacia trees dot the landscape.
 
 Flatish green terrain with the occasional bush.
 
+Biome Color: 51B57D
 <br>Ground Cover: Grass
 <br>Trees: None
 <br>Plants: Grass, Bush, Dandelion, Rose
@@ -291,6 +311,7 @@ Flatish green terrain with the occasional bush.
 
 Cold snowy forests.
 
+Biome Color: 5BA68D
 <br>Ground Cover: Snow, Grass
 <br>Trees: Oak
 <br>Plants: Grass, Dandelion, Rose
@@ -304,6 +325,7 @@ Cold snowy forests.
 
 Cold, yet lush, forests.
 
+Biome Color: 338277
 <br>Ground Cover: Snow, Grass
 <br>Trees: Fir
 <br>Plants: Grasses, Dandelion, Toadstool
@@ -317,6 +339,7 @@ Cold, yet lush, forests.
 
 Modelled after Vancouver, massive fir trees everywhere.
 
+Biome Color: 338235
 <br>Ground Cover: Grass
 <br>Trees: Fir
 <br>Plants: Grass, Fern, Toad Stool, Mushrooms
@@ -330,6 +353,7 @@ Modelled after Vancouver, massive fir trees everywhere.
 
 Designed to resemble the tundra from Minecraft beta 1.7.3.
 
+Biome Color: 305A85
 <br>Ground Cover: Snow, Grass
 <br>Trees: Small Oak
 <br>Plants: None
@@ -343,6 +367,7 @@ Designed to resemble the tundra from Minecraft beta 1.7.3.
 
 Dry blighted land covered in dry cracked sand with brown murky water.
 
+Biome Color: 9E7C41
 <br>Ground Cover: Cracked Sand
 <br>Trees: None
 <br>Plants: Dead Grass
@@ -356,6 +381,7 @@ Dry blighted land covered in dry cracked sand with brown murky water.
 
 Nice peaceful forests.
 
+Biome Color: 85B53E
 <br>Ground Cover: Grass
 <br>Trees: Oak
 <br>Plants: Grass, Leaf Piles
