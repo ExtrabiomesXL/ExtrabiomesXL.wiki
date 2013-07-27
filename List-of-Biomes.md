@@ -105,7 +105,7 @@ Green highlands. Calla Lily and Buttercup flowers thrive.
 Biome Color: 68C474
 <br>Ground Cover: Grass
 <br>Trees: Oak, Japanese Maple, Cypress, Japanese Maple Bush
-<br>Flora: Grass, Buttercup Flower, Calla Lily, Dandelion, Rose
+<br>Flora: Grass, Buttercup, Calla Lily, Dandelion, Rose
 <br>Fauna: Sheep, Pig, Chicken
 <br>Temperature: Normal
 <br>Humidity: Damp
