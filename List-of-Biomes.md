@@ -119,7 +119,7 @@ Taller greener swamps. Leaves pile up creating the perfect environment for mushr
 Biome Color: 68C474
 <br>Ground Cover: Grass
 <br>Trees: Oak, Bald Cypress(2x2 tree)
-<br>Flora: Lavender, Cattail, Mushroom, Vine, Lily Pads, Leaf Pile
+<br>Flora: Hydrangea, Cattail, Mushroom, Vine, Lily Pads, Leaf Pile
 <br>Fauna: Sheep, Chicken, Cow
 <br>Temperature: Normal 
 <br>Humidity: Damp
