@@ -7,7 +7,7 @@ Cold and dry mountainous rocky region, scattered fir trees. Extremely snowy.
 Biome Color: 8DACC4
 <br>Ground Cover: Snow, Stone
 <br>Trees: Fir
-<br>Plants: None
+<br>Flora: None
 <br>Fauna: Chicken, Cow
 <br>Temperature: Icy
 <br>Humidity: Arid
@@ -21,7 +21,7 @@ Mostly flat terrain with some mountains of varying height, exclusive brown, oran
 Biome Color: F29C11
 <br>Ground Cover: Grass
 <br>Trees: Oak, Vermillion Autumn, Umber Autumn, Blaze Orange Autumn, Citrine Autumn
-<br>Plants: Grass, Rose, Dandelion, Toad Stool, Autumn Shrub, Mushrooms
+<br>Flora: Grass, Rose, Dandelion, Toad Stool, Autumn Shrub, Mushrooms
 <br>Fauna: Cow, Sheep, Chicken
 <br>Temperature: Normal
 <br>Humidity: Normal
@@ -35,7 +35,7 @@ Temperate, moderately humid flat areas, with occasional hills. Birch trees thriv
 Biome Color: 62BF6C
 <br>Ground Cover: Grass
 <br>Trees: Birch
-<br>Plants: Grass, Dandelion, Rose
+<br>Flora: Grass, Dandelion, Rose
 <br>Fauna: Cow, Sheep, Chicken, Pig
 <br>Temperature: Normal
 <br>Humidity: Normal
@@ -48,13 +48,13 @@ Minecraft's jungle in the mountains.
 
 Biome Color: 2c4205
 <br>Ground Cover: Grass
-<br>Trees: Jungle, Oak
-<br>Plants: Bush, Grass, Dandelion, Rose, Cocoa, Vine, Fern
+<br>Trees: Jungle, Oak, Rainbow Eucalyptus(2x2 tree)
+<br>Flora: Bush, Grass, Dandelion, Rose, Cocoa, Vine, Fern
 <br>Fauna: Ocelot, Sheep, Pig
 <br>Temperature: Warm
 <br>Humidity: Damp
 
-<br>![Extreme Jungle biome](http://i.imgur.com/PKN1dl.jpg)
+<br>![Extreme Jungle biome](http://i.imgur.com/Ab6TrAe.jpg)
 ***
 **Forested Hills**
 
@@ -62,8 +62,8 @@ Hilly forests. Wolves love it.
 
 Biome Color: 3BB61E
 <br>Ground Cover: Grass
-<br>Trees: Oak
-<br>Plants: Tall Grass, Rose, Dandelion
+<br>Trees: Oak, Japanese Maple, Cypress, Japanese Maple Bush
+<br>Flora: Tall Grass, Rose, Dandelion
 <br>Fauna: Cow, Wolf
 <br>Temperature: Normal
 <br>Humidity: Normal
@@ -77,7 +77,7 @@ Scattered forested islands. Wolves enjoy the swimming.
 Biome Color: 62BF6C
 <br>Ground Cover: Grass
 <br>Trees: Oak
-<br>Plants: Tall Grass, Rose, Dandelion, Toad Stool
+<br>Flora: Tall Grass, Rose, Dandelion, Toad Stool
 <br>Fauna: Wolves
 <br>Temperature: Normal
 <br>Humidity: Normal
@@ -91,7 +91,7 @@ Lifeless massive ice mountains.
 Biome Color: 77A696
 <br>Ground Cover: Snow, Ice
 <br>Trees: None
-<br>Plants: None
+<br>Flora: None
 <br>Fauna: None
 <br>Temperature: Icy
 <br>Humidity: Arid
@@ -104,8 +104,8 @@ Green highlands. White and orange flowers thrive.
 
 Biome Color: 68C474
 <br>Ground Cover: Grass
-<br>Trees: Oak
-<br>Plants: Grass, Orange Flower, White Flower, Dandelion, Rose
+<br>Trees: Oak, Japanese Maple, Cypress, Japanese Maple Bush
+<br>Flora: Grass, Orange Flower, Calla Lily, Dandelion, Rose
 <br>Fauna: Sheep, Pig, Chicken
 <br>Temperature: Normal
 <br>Humidity: Damp
@@ -118,8 +118,8 @@ Taller greener swamps. Leaves pile up creating the perfect environment for mushr
 
 Biome Color: 68C474
 <br>Ground Cover: Grass
-<br>Trees: Oak
-<br>Plants: Hydrangea, Cattail, Mushroom, Vine, Lily Pads, Leaf Pile
+<br>Trees: Oak, Bald Cypress(2x2 tree)
+<br>Flora: Lavender, Cattail, Mushroom, Vine, Lily Pads, Leaf Pile
 <br>Fauna: Sheep, Chicken, Cow
 <br>Temperature: Normal 
 <br>Humidity: Damp
@@ -133,7 +133,7 @@ Flat barren snow fields. Used by Irvin Kershner in 1979 to film the Battle of Ho
 Biome Color: 7DA0B5
 <br>Ground Cover: Thick Snow
 <br>Trees: None
-<br>Plants: None
+<br>Flora: None
 <br>Fauna: None
 <br>Temperature: Icy
 <br>Humidity: Arid
@@ -147,7 +147,7 @@ Deep grassy wetlands.
 Biome Color: 0000ff
 <br>Ground Cover: Grass, Water
 <br>Trees: None
-<br>Plants: Grass, Dandelion, Rose
+<br>Flora: Grass, Dandelion, Rose
 <br>Fauna: Sheep
 <br>Temperature: Normal
 <br>Humidity: Damp
@@ -161,8 +161,8 @@ Flat green terrain, packed with tall grass and various flowers.
 Biome Color: 1ABF00
 <br>Ground Cover: Grass
 <br>Trees: Oak
-<br>Plants: Grass, Rose, Dandelion
-<br>Fauna: Sheep, Pig, Chicken
+<br>Flora: Grass, Rose, Dandelion
+<br>Fauna: Sheep, Pig, Chicken, Horse
 <br>Temperature: Normal
 <br>Humidity: Normal
 
@@ -174,8 +174,8 @@ Mildly varied lush terrain. Ocelots and Chickens abound. Quicksand makes travel 
 
 Biome Color: 41D923
 <br>Ground Cover: Grass, Quicksand
-<br>Trees: Large Oak, Small Oak
-<br>Plants: Grass, Rose, Dandelion, Fern, Vine, Lily Pad
+<br>Trees: Large Oak, Small Oak, Rainbow Eucalyptus
+<br>Flora: Grass, Rose, Dandelion, Fern, Vine, Lily Pad
 <br>Fauna: Pig
 <br>Temperature: Warm
 <br>Humidity: Damp
@@ -189,7 +189,7 @@ Desert highlands.
 Biome Color: FA9418
 <br>Ground Cover: Sand
 <br>Trees: None
-<br>Plants: Cactus
+<br>Flora: Cactus
 <br>Fauna: None
 <br>Temperature: Hot
 <br>Humidity: Arid
@@ -203,8 +203,8 @@ Mountainous red badlands.
 Biome Color: C4722F
 <br>Ground Cover: Red Rock
 <br>Trees: None
-<br>Plants: Brown Grass
-<br>Fauna: None
+<br>Flora: Brown Grass
+<br>Fauna: Horse
 <br>Temperature: Hot
 <br>Humidity: Arid
 
@@ -217,7 +217,7 @@ Minecraft's taiga in the mountains.
 Biome Color: B6659
 <br>Ground Cover: Snow, Grass
 <br>Trees: Spruce
-<br>Plants:
+<br>Flora:
 <br>Fauna:
 <br>Temperature: Icy
 <br>Humidity: Normal
@@ -231,7 +231,7 @@ Designed to resemble the taiga biome of Minecraft beta 1.8.
 Biome Color: 469C7E
 <br>Ground Cover: Grass
 <br>Trees: Spruce
-<br>Plants: Grass, Dandelion, Rose
+<br>Flora: Grass, Dandelion, Rose
 <br>Fauna: Cow, Sheep, Chicken
 <br>Temperature: Normal
 <br>Humidity: Normal
@@ -244,8 +244,8 @@ Mountainous warm humid forests.
 
 Biome Color: 0BD626
 <br>Ground Cover: Grass
-<br>Trees: Oak
-<br>Plants: Grass, Fern, Dandelion, Rose
+<br>Trees: Oak, Rainbow Eucalyptus
+<br>Flora: Grass, Fern, Dandelion, Rose
 <br>Fauna: Sheep
 <br>Temperature: Normal
 <br>Humidity: Damp
@@ -259,8 +259,8 @@ Smooth mountains featuring towering redwood trees.
 Biome Color: 0BD626
 <br>Ground Cover: Grass
 <br>Trees: Redwood
-<br>Plants: Grass, Dandelion, Rose, Fern
-<br>Fauna: Sheep, Pig, Chickene
+<br>Flora: Grass, Dandelion, Rose, Fern
+<br>Fauna: Sheep, Pig, Chicken
 <br>Temperature: Normal
 <br>Humidity: Damp
 
@@ -273,7 +273,7 @@ Warm, humdid, green redwood forests.
 Biome Color: 4AC758
 <br>Ground Cover: Grass
 <br>Trees: Redwood, Fir
-<br>Plants: Rose, Dandelion, Fern
+<br>Flora: Rose, Dandelion, Fern
 <br>Fauna: Pig
 <br>Temperature: Normal
 <br>Humidity: Damp
@@ -287,8 +287,8 @@ Very flat grassy desert. Acacia trees dot the landscape.
 Biome Color: BFA243
 <br>Ground Cover: Grass
 <br>Trees: Acacia
-<br>Plants: Grass, Purple Flower
-<br>Fauna: Sheep, Chicken, Cow
+<br>Flora: Grass, Lavender Flower
+<br>Fauna: Sheep, Chicken, Cow, Horse
 <br>Temperature: Hot
 <br>Humidity: Arid
 
@@ -301,8 +301,8 @@ Flatish green terrain with the occasional bush.
 Biome Color: 51B57D
 <br>Ground Cover: Grass
 <br>Trees: None
-<br>Plants: Grass, Bush, Dandelion, Rose
-<br>Fauna: Chicken, Sheep
+<br>Flora: Grass, Bush, Dandelion, Rose
+<br>Fauna: Chicken, Sheep, Horse
 <br>Temperature: Normal
 <br>Humidity: Normal
 
@@ -315,7 +315,7 @@ Cold snowy forests.
 Biome Color: 5BA68D
 <br>Ground Cover: Snow, Grass
 <br>Trees: Oak
-<br>Plants: Grass, Dandelion, Rose
+<br>Flora: Grass, Dandelion, Rose
 <br>Fauna: Cow, Sheep
 <br>Temperature: Cold
 <br>Humidity: Normal
@@ -329,7 +329,7 @@ Cold, yet lush, forests.
 Biome Color: 338277
 <br>Ground Cover: Snow, Grass
 <br>Trees: Fir
-<br>Plants: Grasses, Dandelion, Toadstool
+<br>Flora: Grasses, Dandelion, Toadstool
 <br>Fauna: Cow
 <br>Temperature: Cold
 <br>Humidity: Damp
@@ -343,7 +343,7 @@ Modelled after Vancouver, massive fir trees everywhere.
 Biome Color: 338235
 <br>Ground Cover: Grass
 <br>Trees: Fir
-<br>Plants: Grass, Fern, Toad Stool, Mushrooms
+<br>Flora: Grass, Fern, Toad Stool, Mushrooms
 <br>Fauna: Cow
 <br>Temperature: Normal
 <br>Humidity: Damp
@@ -357,7 +357,7 @@ Designed to resemble the tundra from Minecraft beta 1.7.3.
 Biome Color: 305A85
 <br>Ground Cover: Snow, Grass
 <br>Trees: Small Oak
-<br>Plants: None
+<br>Flora: None
 <br>Fauna: Pig, Chicken
 <br>Temperature: Icy
 <br>Humidity: Arid
@@ -371,7 +371,7 @@ Dry blighted land covered in dry cracked sand with brown murky water.
 Biome Color: 9E7C41
 <br>Ground Cover: Cracked Sand
 <br>Trees: None
-<br>Plants: Dead Grass
+<br>Flora: Dead Grass
 <br>Fauna: None
 <br>Temperature: Hot
 <br>Humidity: Arid
@@ -385,8 +385,8 @@ Nice peaceful forests.
 Biome Color: 85B53E
 <br>Ground Cover: Grass
 <br>Trees: Oak
-<br>Plants: Grass, Leaf Piles
-<br>Fauna: Sheep, Chicken, Cow
+<br>Flora: Grass, Leaf Piles
+<br>Fauna: Sheep, Chicken, Cow, Horse
 <br>Temperature: Normal
 <br>Humidity: Normal
 
