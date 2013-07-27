@@ -26,7 +26,7 @@ Biome Color: F29C11
 <br>Temperature: Normal
 <br>Humidity: Normal
 
-<br>![Autumn Woods biome](http://img4.imageshack.us/img4/4875/w8b.png)
+<br>![Autumn Woods biome](http://i.imgur.com/CBcmaZj.jpg)
 ***
 **Birch Forest**
 
