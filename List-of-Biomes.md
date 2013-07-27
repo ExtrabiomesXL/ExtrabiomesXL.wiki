@@ -20,13 +20,13 @@ Mostly flat terrain with some mountains of varying height, exclusive brown, oran
 
 Biome Color: F29C11
 <br>Ground Cover: Grass
-<br>Trees: Oak, Purple Autumn, Brown Autumn, Orange Autumn, Yellow Autumn
+<br>Trees: Oak, Vermillion Autumn, Umber Autumn, Blaze Orange Autumn, Citrine Autumn
 <br>Plants: Grass, Rose, Dandelion, Toad Stool, Autumn Shrub, Mushrooms
 <br>Fauna: Cow, Sheep, Chicken
 <br>Temperature: Normal
 <br>Humidity: Normal
 
-<br>![Autumn Woods biome](http://i.imgur.com/0mfVcl.jpg)
+<br>![Autumn Woods biome](http://img4.imageshack.us/img4/4875/w8b.png)
 ***
 **Birch Forest**
 
