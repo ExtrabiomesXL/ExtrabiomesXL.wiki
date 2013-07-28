@@ -110,7 +110,7 @@ Biome Color: 68C474
 <br>Temperature: Normal
 <br>Humidity: Damp
 
-<br>![Green Hills biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/GreenHills.png)
+<br>![Green Hills biome](http://i.imgur.com/hAOK3MI.jpg)
 ***
 **Green Swamplands**
 
