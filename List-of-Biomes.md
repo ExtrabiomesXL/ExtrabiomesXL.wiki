@@ -62,13 +62,13 @@ Hilly forests. Wolves love it.
 
 Biome Color: 3BB61E
 <br>Ground Cover: Grass
-<br>Trees: Oak, Japanese Maple, Cypress, Japanese Maple Bush
+<br>Trees: Oak, Japanese Maple, Cypress
 <br>Flora: Tall Grass, Rose, Dandelion
 <br>Fauna: Cow, Wolf
 <br>Temperature: Normal
 <br>Humidity: Normal
 
-<br>![Forested hills biome](http://i.imgur.com/bc0Azl.jpg)
+<br>![Forested hills biome](http://i.imgur.com/JQ1VSUo.jpg)
 ***
 **Forested Island**
 
