@@ -20,7 +20,7 @@ Mostly flat terrain with some mountains of varying height, exclusive brown, oran
 
 Biome Color: F29C11
 <br>Ground Cover: Grass
-<br>Trees: Oak, Vermillion Autumn, Umber Autumn, Blaze Orange Autumn, Citrine Autumn
+<br>Trees: Oak, Vermillion Autumn, Umber Autumn, Golden Rod Autumn, Citrine Autumn, Japanese Maple
 <br>Flora: Grass, Rose, Dandelion, Toad Stool, Autumn Shrub, Mushrooms
 <br>Fauna: Cow, Sheep, Chicken
 <br>Temperature: Normal
