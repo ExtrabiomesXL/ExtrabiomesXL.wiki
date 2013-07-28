@@ -390,4 +390,4 @@ Biome Color: 85B53E
 <br>Temperature: Normal
 <br>Humidity: Normal
 
-<br>![Woodland biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Woodlands.png)
+<br>![Woodland biome](http://i.imgur.com/15muPJ7.png)
