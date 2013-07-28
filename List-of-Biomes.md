@@ -292,7 +292,7 @@ Biome Color: BFA243
 <br>Temperature: Hot
 <br>Humidity: Arid
 
-<br>![Savanna biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Savanna.png)
+<br>![Savanna biome](http://i.imgur.com/FbVYHJr.png)
 ***
 **Shrubland**
 
