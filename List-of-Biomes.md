@@ -166,7 +166,7 @@ Biome Color: 1ABF00
 <br>Temperature: Normal
 <br>Humidity: Normal
 
-<br>![Meadow biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Meadow.png)
+<br>![Meadow biome](http://i.imgur.com/pPpXnLM.png)
 ***
 **Mini Jungle**
 
@@ -390,4 +390,4 @@ Biome Color: 85B53E
 <br>Temperature: Normal
 <br>Humidity: Normal
 
-<br>![Woodland biome](http://i.imgur.com/15muPJ7.png)
+<br>![Woodland biome](http://i.imgur.com/0g6n9Ih.jpg)
