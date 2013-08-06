@@ -124,7 +124,7 @@ Biome Color: 68C474
 <br>Temperature: Normal 
 <br>Humidity: Damp
 
-<br>![Green Swamp biome](http://i.imgur.com/fGY84c8.jpg)
+<br>![Green Swamp biome](http://i.imgur.com/8N1rQeA.jpg)
 ***
 **Ice Wasteland**
 
