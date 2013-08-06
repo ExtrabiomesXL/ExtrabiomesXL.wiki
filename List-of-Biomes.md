@@ -40,7 +40,7 @@ Biome Color: 62BF6C
 <br>Temperature: Normal
 <br>Humidity: Normal
 
-<br>![Birch Forest biome](http://i.imgur.com/h03Jql.jpg)
+<br>![Birch Forest biome](http://i.imgur.com/LVldoiw.jpg)
 ***
 **Extreme Jungle**
 
