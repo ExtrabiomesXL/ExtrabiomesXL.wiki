@@ -208,7 +208,7 @@ Biome Color: C4722F
 <br>Temperature: Hot
 <br>Humidity: Arid
 
-<br>![Mountain Ridge biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/MountainRidge.png)
+<br>![Mountain Ridge biome](http://i.imgur.com/jWBfDU9.jpg)
 ***
 **Mountain Taiga**
 
