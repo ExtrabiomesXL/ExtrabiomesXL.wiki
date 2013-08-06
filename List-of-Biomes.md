@@ -306,7 +306,7 @@ Biome Color: 51B57D
 <br>Temperature: Normal
 <br>Humidity: Normal
 
-<br>![Shrubland biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Shrubland.png)
+<br>![Shrubland biome](http://i.imgur.com/VTwFVDX.jpg)
 ***
 **Snow Forest**
 
