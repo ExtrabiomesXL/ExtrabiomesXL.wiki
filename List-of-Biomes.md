@@ -250,7 +250,7 @@ Biome Color: 0BD626
 <br>Temperature: Normal
 <br>Humidity: Damp
 
-<br>![Rainforest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/Rainforest.png)
+<br>![Rainforest biome](http://i.imgur.com/fO8f61j.jpg)
 ***
 **Redwood Forest**
 
