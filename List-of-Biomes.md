@@ -236,7 +236,7 @@ Biome Color: 469C7E
 <br>Temperature: Normal
 <br>Humidity: Normal
 
-<br>![Pine Forest biome](http://i1178.photobucket.com/albums/x361/AndrewSupertrampHolley/PineForest2.png)
+<br>![Pine Forest biome](http://i.imgur.com/ZkkUZE3.jpg)
 ***
 **Rainforest**
 
