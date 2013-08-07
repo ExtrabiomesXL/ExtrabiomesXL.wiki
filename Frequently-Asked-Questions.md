@@ -55,24 +55,14 @@ Mojang blends biomes to vary terrain and help with transitions. The [Minecraft w
 
 <a name="forgeinstall"></a>
 ## How do I properly install Minecraft Forge?
-**Client / Single Player**
-
-1. Download the [latest recommended universal build](http://jenkins.minecraftforge.net:7070/job/Forge/forge-recommended/). _Do not download the source archive._
-2. Open that forge download with an archiver. I recommend [7zip](http://www.7-zip.org/).
-3. Open the minecraft.jar file with your archiver (7zip).
-4. Copy the files from inside the forge download into the minecraft.jar file.
-5. __*On Windows and Linux*__, delete the META_INF folder.<br /><strong><em>On Mac</em></strong>, go into the META_INF folder and delete only the files which begin with 'MOJANG'. **Leave the rest untouched.**
-6. Close both archives and run your client once. Exit the game without loading or creating a world.
-7. If you have done everything right, you will now have a 'mods' folder in your .minecraft folder.
-
-**Server**
-
-1. Download the [latest recommended universal build](http://jenkins.minecraftforge.net:7070/job/Forge/forge-recommended/). _Do not download the source archive._
-2. Open that forge download with an archiver. I recommend [7zip](http://www.7-zip.org/).
-3. Open the minecraft_server.jar file with your archiver (7zip).
-4. Copy the files from inside the forge download into the minecraft_server.jar file.
-5. Close both archives and run your server once. Exit the game.
-6. If you have done everything right, you will now have a 'mods' folder in the same folder where you run minecraft_server.jar.
+1. [Download the Minecraft Forge installer jar file for the appropriate version.](http://files.minecraftforge.net/minecraftforge/minecraftforge-installer-recommended.jar)
+2. Run the Minecraft Forge installer either by double-clicking the .jar or by running this command in a command prompt/terminal:
+```
+java -jar minecraftforge-installer-*version*.jar
+```
+whereas \*version\* is the version specified by the Minecraft Forge installer file name.
+3. Follow the directions in the installer.
+4. Run Minecraft once after completing the Minecraft Forge installer to ensure Minecraft generates needed folders and files needed to install ExtrabiomesXL and other mods.
 
 <a name="support"></a>
 ## I have an issue and need support. What information do I need to provide?
