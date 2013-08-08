@@ -4,4 +4,6 @@ For trees that are 2x2, the saplings must land in the 2x2 pattern for them to se
 
 Because some areas like the Extreme Jungle or Mini Jungle biomes have so many ferns and bushes on the ground, it is recommended that you clear those from the area if you are trying to get the 2x2 tree to plant, so there are more empty blocks.
 
+If you do not want to have the saplings self plant, you can turn the chance to 0 in the EBXL config file.  You can also change the chance they have to self plant.  This is configurable by each tree.
+
 Currently the self planting feature only works on trees and bushes added by EBXL.
