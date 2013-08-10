@@ -34,7 +34,7 @@ Temperate, moderately humid flat areas, with occasional hills. Birch trees thriv
 
 Biome Color: 62BF6C
 <br>Ground Cover: Grass
-<br>Trees: Birch
+<br>Trees: Birch, Sakura Blossom Tree
 <br>Flora: Grass, Dandelion, Rose
 <br>Fauna: Cow, Sheep, Chicken, Pig
 <br>Temperature: Normal
@@ -62,7 +62,7 @@ Hilly forests. Wolves love it.
 
 Biome Color: 3BB61E
 <br>Ground Cover: Grass
-<br>Trees: Oak, Japanese Maple, Cypress
+<br>Trees: Oak, Japanese Maple, Cypress, Sakura Blossom Tree
 <br>Flora: Tall Grass, Rose, Dandelion
 <br>Fauna: Cow, Wolf
 <br>Temperature: Normal
@@ -76,7 +76,7 @@ Scattered forested islands. Wolves enjoy the swimming.
 
 Biome Color: 62BF6C
 <br>Ground Cover: Grass
-<br>Trees: Oak
+<br>Trees: Oak, Sakura Blossom Tree
 <br>Flora: Tall Grass, Rose, Dandelion, Toad Stool
 <br>Fauna: Wolves
 <br>Temperature: Normal
@@ -104,7 +104,7 @@ Green highlands. Calla Lily and Buttercup flowers thrive.
 
 Biome Color: 68C474
 <br>Ground Cover: Grass
-<br>Trees: Oak, Japanese Maple, Cypress
+<br>Trees: Oak, Japanese Maple, Cypress, Sakura Blossom Tree
 <br>Flora: Grass, Buttercup, Calla Lily, Dandelion, Rose
 <br>Fauna: Sheep, Pig, Chicken
 <br>Temperature: Normal
@@ -161,7 +161,7 @@ Flat green terrain, packed with tall grass and various flowers.
 Biome Color: 1ABF00
 <br>Ground Cover: Grass
 <br>Trees: Oak
-<br>Flora: Grass, Rose, Dandelion
+<br>Flora: Grass, Rose, Dandelion, Buttercup, Calla Lily, Hydrangea
 <br>Fauna: Sheep, Pig, Chicken, Horse
 <br>Temperature: Normal
 <br>Humidity: Normal
@@ -384,7 +384,7 @@ Nice peaceful forests.
 
 Biome Color: 85B53E
 <br>Ground Cover: Grass
-<br>Trees: Oak
+<br>Trees: Oak, Japanes Maple, Cypress, Sakura Blossom Tree
 <br>Flora: Grass, Leaf Piles
 <br>Fauna: Sheep, Chicken, Cow, Horse
 <br>Temperature: Normal
