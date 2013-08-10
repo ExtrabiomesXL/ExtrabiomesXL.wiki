@@ -35,7 +35,7 @@ Temperate, moderately humid flat areas, with occasional hills. Birch trees thriv
 Biome Color: 62BF6C
 <br>Ground Cover: Grass
 <br>Trees: Birch, Sakura Blossom Tree
-<br>Flora: Grass, Dandelion, Rose
+<br>Flora: Grass, Dandelion, Rose, Buttercup, Calla Lily, Hydrangea
 <br>Fauna: Cow, Sheep, Chicken, Pig
 <br>Temperature: Normal
 <br>Humidity: Normal
