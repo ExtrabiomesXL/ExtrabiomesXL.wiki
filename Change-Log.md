@@ -1,3 +1,20 @@
+3.14.1 for Minecraft 1.6.2
+-----
+* Forestry and Buildcraft support fixed
+* TreeCapitator support fixed
+* Sapling drop rate balanced
+* EBXL flowers now spawn in more biomes
+* New quarter logs drop the proper item and any improper ones can now be crafted into planks
+* Fixed some settings in the config file that were not being loaded properly
+* Decorator settings are now usable
+* The bald cypress tree can now spawn in the shallow water of the Green Swamp
+* Language file updates
+* Misc bug fixes/code cleanup
+* Added a new tree called the Sakura Blossom Tree, which is using a new smaller log type. It can be found in the Birch Forest, Green Hills, Forested Hills, Forested Island and Woodland biomes.
+
+
+
+
 3.14.0 for Minecraft 1.6.2
 -----
 * 5 New Trees and Shrubs
