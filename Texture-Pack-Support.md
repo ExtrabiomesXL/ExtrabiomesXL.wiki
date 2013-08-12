@@ -23,9 +23,12 @@ The following texture packs provide support for ExtrabiomesXL:
 * [T42](http://minecraft.nitrousbutterfly.com/) by tpelham42
 * [Zedercraft] (http://www.minecraftforum.net/topic/1739236-64x-152snapshot-13w21a-zedercraft-texturepack-now-with-aether-2-support/) by Zeder95
 
+## 128x
+*  [vonDoomCraft] (https://www.dropbox....trabiomesXL.zip) by druha
+
 ## Multiple Resolutions
 * [NP Texture Pack](http://minecrafthdtexture.com) by Nuttyprot
-* [Sphax BDCraft support](http://bdcraft.net/community/pbdc-patches-rel/extrabiomesxl-t154.html) by HanFox and Sphax BDCraft](http://bdcraft.net/) by Cybermaxke
+* [Sphax BDCraft support](http://bdcraft.net/community/pbdc-patches-rel/extrabiomesxl-t154.html) by HanFox and Sphax BDCraft](http://bdcraft.net/) by Cybermaxke 
 * [Delta-NP Extrabiomes XL] (http://www.minecraftforum.net/topic/1747506-151147deltacraft-modpack-texture-addonsfixes/) by DrakeBD
 
 Please leave a message in our forum thread if you have created a pack you would like included.
