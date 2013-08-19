@@ -6,6 +6,7 @@ When donating, feel free to include your forum name for credit in the personal m
 * **KaciFox:** $25.00
 * **redwaller66:** $20.00
 * **voythas:** $15.00
+* **Niklas:** $10.00
 * **Brandon:** $10.00
 * **Michael:** $10.00
 * **Greyhawk:** $10.00
