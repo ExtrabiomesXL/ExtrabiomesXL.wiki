@@ -24,7 +24,7 @@ The following texture packs provide support for ExtrabiomesXL:
 * [Zedercraft] (http://www.minecraftforum.net/topic/1739236-64x-152snapshot-13w21a-zedercraft-texturepack-now-with-aether-2-support/) by Zeder95
 
 ## 128x
-*  [vonDoomCraft] (https://www.dropbox....trabiomesXL.zip) by druha
+*  [vonDoomCraft] (https://www.dropbox.com/s/8u3i79opcc75nip/vonDoomCraft_ExtrabiomesXL.zip) by druha
 
 ## Multiple Resolutions
 * [NP Texture Pack](http://minecrafthdtexture.com) by Nuttyprot
