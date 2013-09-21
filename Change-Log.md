@@ -1,3 +1,12 @@
+3.14.2 for Minecraft 1.6.4
+-----
+* Updated for 1.6.4
+* Added OreDictionary support for the Log Turner
+* Maple textures are fixed
+
+
+
+
 3.14.1 for Minecraft 1.6.2
 -----
 * Forestry and Buildcraft support fixed
