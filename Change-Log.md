@@ -3,6 +3,7 @@
 * Updated for 1.6.4
 * Added OreDictionary support for the Log Turner
 * Maple textures are fixed
+* Localization updates
 
 
 
