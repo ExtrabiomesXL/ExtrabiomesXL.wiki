@@ -2,6 +2,7 @@
 -----
 * Added support for ATG API
 * Fixed some issues with TE3
+* Fixed to work with newer versions of Minecraft Forge
 * Fixed crafting issues with custom slabs/stairs
 * Added checks to hopefully prevent generation of disabled biomes
 
