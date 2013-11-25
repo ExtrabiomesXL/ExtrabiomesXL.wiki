@@ -1,3 +1,13 @@
+3.14.3 for Minecraft 1.6.4
+-----
+* Added support for ATG API
+* Fixed some issues with TE3
+* Fixed crafting issues with custom slabs/stairs
+* Added checks to hopefully prevent generation of disabled biomes
+
+
+
+
 3.14.2 for Minecraft 1.6.4
 -----
 * Updated for 1.6.4
