@@ -1,7 +1,7 @@
 3.14.5 for Minecraft 1.6.4
 -----
-* Fixed crash when biomes are disabled
-* Improved support for Turkish capitalization
+* Fixed crashes when biomes are disabled
+* Addressed potential issues with using toUpperCase/toLowerCase when locale is Turkish
 
 
 
@@ -9,10 +9,10 @@
 3.14.3 for Minecraft 1.6.4
 -----
 * Added support for ATG API
-* Fixed some issues with TE3
-* Fixed to work with newer versions of Minecraft Forge
+* Removed TE3 API calls that are no longer applicable
+* Added unique internal names to items/blocks to support updating EBXL worlds to 1.7
 * Fixed crafting issues with custom slabs/stairs
-* Added checks to hopefully prevent generation of disabled biomes
+* Added checks to prevent issues with disabled biomes
 
 
 
