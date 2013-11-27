@@ -1,3 +1,11 @@
+3.14.5 for Minecraft 1.6.4
+-----
+* Fixed crash when biomes are disabled
+* Improved support for Turkish capitalization
+
+
+
+
 3.14.3 for Minecraft 1.6.4
 -----
 * Added support for ATG API
