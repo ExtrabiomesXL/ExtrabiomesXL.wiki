@@ -1,6 +1,7 @@
-**Please note that all ExtrabiomesXL profit goes to MisterFiber and MisterFiber only. ScottKillen has specifically requested to not make any profit from ExtrabiomesXL.**
+**Please note that all ExtrabiomesXL profit goes to Mr. Fibre at the moment.**
 
 When donating, feel free to include your forum name for credit in the personal message. :)
+Donations are in Canadian dollars.
 
 * **James:** $25.00
 * **KaciFox:** $25.00
@@ -12,6 +13,7 @@ When donating, feel free to include your forum name for credit in the personal m
 * **Greyhawk:** $10.00
 * **TheWhipMan:** $10.00
 * **pero:** $10.00
+* **Sheenrox82:** $5.00
 * **Alex:** 5.00
 * **Michael:** $5.00
 * **Jacob:** $5.00
