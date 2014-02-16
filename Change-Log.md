@@ -1,3 +1,17 @@
+3.15.2 for Minecraft 1.6.4 February 14, 2014
+-----
+* Added delphinium belladonna and blue poppies.
+* Added new dyes for white, black, brown, and blue.
+* Updated some flowers to now produce these dyes.
+* Added eelgrass subaquatic plant.
+* Added gloriosa vines.
+* Added configuration settings to control the density of new flowers in each biome.
+* Added strawberries, chocolate, and chocolate covered strawberries.
+* Improved ability of flowers to spawn in snowy biomes.
+* Removed toadstools from snowy biomes.
+* Fixed some plants that were unintentionally changing colors to match their biome.
+* Fixed the "already decorating" errors sometimes encountered when generating large trees.
+
 3.15 for Minecraft 1.6.4 February 1, 2014
 -----
 * Configuration file has been moved out of it's own directory, there is no real reason to have a directory with just one file in it. Also the config file also keeps a version number in it now, so that in the future if we change the defaults for any settings, or add a new setting for some thing that previously did not have a setting, we can set the setting so that if you upgrade it will default to the old behavior and not break any world, and if you want the new behavior you can turn it on.
