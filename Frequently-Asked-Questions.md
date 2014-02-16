@@ -16,7 +16,7 @@ To determine your rights under the Creative Commons Attribution-ShareAlike 3.0 U
 
 <a name="classicmode"></a>
 ## How do I enable classic (no custom blocks) mode?
-You can disable custom blocks by setting their ids to 0 in the config file. The mod is designed to default to vanilla blocks when custom blocks are disabled, so you can enable "classic" mode by setting all custom block ids to 0.
+This no longer is available.  Changes to Forge have made it so that you can only have one ID set to 0.
 
 <a name="crackedsand"></a>
 ## How do I control the growth of cracked sand?
