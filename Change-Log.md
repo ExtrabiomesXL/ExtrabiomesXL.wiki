@@ -21,6 +21,13 @@ Changes:
 * Fixed some plants that were unintentionally changing colors to match their biome.
 * Fixed the "already decorating" errors sometimes encountered when generating large trees.
 
+3.15.1 for Minecraft 1.6.4 February 2, 2014
+-----
+Bug Fixes:
+* Updated New Dawn API
+* Fixed crash on Server due to code running that should only run on the client.
+* Fixed version number in mcmod.info and previous blog post.
+
 3.15 for Minecraft 1.6.4 February 1, 2014
 -----
 * Configuration file has been moved out of it's own directory, there is no real reason to have a directory with just one file in it. Also the config file also keeps a version number in it now, so that in the future if we change the defaults for any settings, or add a new setting for some thing that previously did not have a setting, we can set the setting so that if you upgrade it will default to the old behavior and not break any world, and if you want the new behavior you can turn it on.
