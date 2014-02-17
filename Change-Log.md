@@ -1,3 +1,12 @@
+3.15.3 for Minecraft 1.6.4 February 16, 2014
+-----
+Bug fixes:
+* Eelgrass no longer causes crashes on servers if a mod asks for the unlocalized name on the server.
+* Our custom dyes no longer cause a crash if another mod asks for the unlocalized name on the server.
+
+Changes:
+* Eelgrass can now grow on grass block under water so as to curtail it breaking if a dirt block changes due to grass spread.
+
 3.15.2 for Minecraft 1.6.4 February 14, 2014
 -----
 * Added delphinium belladonna and blue poppies.
