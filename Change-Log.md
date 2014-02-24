@@ -1,3 +1,10 @@
+3.15.4 for Minecraft 1.6.4 February 23, 2014
+-----
+Bug Fixes:
+* Old block/item ids are kept when upgrading from versions prior to 3.15.
+* Blocks/items can once more be disabled by setting them to 0 in the config. Some blocks that are used in recipes such as redrock can not be disabled without all the things that are made from them being disabled as well.
+* The redrock in the Forestry carpenter recipe has be fixed so that it does not use a random fluid instead of water.
+
 3.15.3 for Minecraft 1.6.4 February 16, 2014
 -----
 Bug fixes:
