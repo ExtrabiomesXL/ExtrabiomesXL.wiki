@@ -1,3 +1,8 @@
+3.15.5 for Minecraft 1.6.4 February 25, 2014
+-----
+Bug fixes:
+* Commented out debug code from flower generation that was causing lag due to log spam.
+
 3.15.4 for Minecraft 1.6.4 February 23, 2014
 -----
 Bug Fixes:
