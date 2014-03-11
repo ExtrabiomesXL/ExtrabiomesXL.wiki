@@ -1,3 +1,23 @@
+3.15.7 for Minecraft 1.6.4 March 10, 2014
+-----
+Bug Fixes:
+* Sakura Log side texture is the correct size once more so that it no longer shows up as a missing texture.
+* Fixed and NPE while generating Large Fir Trees.
+
+Changes:
+* Updated some of the internal block references to make them compatible with the new 1.7 versions.
+
+3.15.6 for Minecraft 1.6.4 March 1, 2014
+-----
+Bug fixes:
+* Fixed crash with tukMC and any other mod that creates fake items for render resulting in invalid metadata in the item form for Mini, Quarter and Elbow logs.
+* Fix server crash from missed placed SideOnly in BlockCustomFlower.
+
+Changes:
+* Tool tips for flowers are now localized, and will automatically wrap text so that it does not need to manually be formatted as such in the localization.
+* Flower names localization has changed for easier translation in the future. No more extrabiomes.flower.0, as the localization string now says the flower name. This breaks most existing translation, but will be better in the long run.
+* Some blocks had their internal "keys" changed in preparation for updating to 1.7, this will result in MC saying that some blocks have changed but it is not an issue as it will not break anything in 1.6.
+
 3.15.5 for Minecraft 1.6.4 February 25, 2014
 -----
 Bug fixes:
