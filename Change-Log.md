@@ -1,3 +1,26 @@
+3.15.8 for Minecraft 1.6.4 May 29, 2014
+-----
+Change Log
+
+Bugfix:
+* Redwood logs are once again craftable into planks.
+* Disabling strawberries by setting their block ID to zero no longer ruins everything.
+* Fixed crashing bug that sometimes occurred when flowers failed to generate.
+* Fixed vanilla biome disabling. It should now be possible to reliably turn off: desert, extreme hills, forest, jungle, swampland, taiga, and plains.
+
+Changes:
+* Strawberry plants now break like any other semi-sturdy block.
+* Right (or left) clicking once will harvest them if they are ripe.
+* Attempting to harvest before they are ready will do nothing.
+* Strawberry plants now identify correctly to Waila.
+* Explicit Forge BiomeDictionary support.
+We've always had whatever automatic support there is, but now it's official.
+* Removed ATG and New Dawn libraries from the jar file.
+This means that things shouldn't explode if you are running a newer but otherwise compatible version of either of these world type mods.
+It also means that the mod is just ever so smaller to download now ;)
+* ALL flowers are now registered with Forestry, not just the original four.
+* Updated Russian localization.
+
 3.15.7 for Minecraft 1.6.4 March 10, 2014
 -----
 Bug Fixes:
