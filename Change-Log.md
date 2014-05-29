@@ -2,7 +2,7 @@
 -----
 Change Log
 
-Bugfix:
+Bugfixes:
 * Redwood logs are once again craftable into planks.
 * Disabling strawberries by setting their block ID to zero no longer ruins everything.
 * Fixed crashing bug that sometimes occurred when flowers failed to generate.
