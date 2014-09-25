@@ -1,3 +1,30 @@
+3.16.RC1 for Minecraft 1.7.10 September 25, 2014
+-----
+Change Log
+
+* Lots of bug fixes left over from porting to 1.7.10
+* No more crafting crashes from half slabs do to a change in the recipe manager between 1.6 and 1.7
+* All our tree now spawn correctly and mini cacti now spawn as themselves instead of the blocks that they tried to spawn on top of.
+* Forestry API has been updated and works again.
+* New uses for our wooden planks:
+
+_Doors_
+
+Most of them still have developer art and we will have them complete for the full release
+By default they can have up to 64 in a stack like vanilla doors in 1.8 and you get three from each crafting action.
+
+If you want stacks or one or only one item per crafting action you can change the setting in the config file.
+Like all other mod doors villagers and zombies will not interact with our doors, and our doors are not considered to be part of villages. This will probably not change till Minecraft 1.8 due to how things are coded in minecraft itself.
+
+_Fences_
+
+Crafted using four of one type of our planks, two on the left and two on the right, with two sticks in the middle.
+
+_Fence Gates_
+
+Crafted using four sticks, two on the left and two on the right, with two planks in the middle.
+
+
 3.15.8 for Minecraft 1.6.4 May 29, 2014
 -----
 Change Log
