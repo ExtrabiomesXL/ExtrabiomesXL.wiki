@@ -1,4 +1,4 @@
-3.16.RC2 for Minecraft 1.7.10 September28, 2014
+3.16.RC2 for Minecraft 1.7.10 September 28, 2014
 -----
 Change Log
 
