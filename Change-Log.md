@@ -1,3 +1,16 @@
+3.16.RC2 for Minecraft 1.7.10 September28, 2014
+-----
+Change Log
+
+Bugfixes
+
+*Biomes once again remember custom id's as set in config.
+
+*Scarecrow and cactus paste are once more craftable.
+
+*Redrock slabs and it's variants register prior to creating their crafting recipes so as to no longer create invalid recipes.
+
+
 3.16.RC1 for Minecraft 1.7.10 September 25, 2014
 -----
 Change Log
