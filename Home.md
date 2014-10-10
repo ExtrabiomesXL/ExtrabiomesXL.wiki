@@ -6,7 +6,7 @@ _Welcome to the ExtrabiomesXL wiki!_
 * [Self Planting Saplings] (/ExtrabiomesXL/ExtrabiomesXL/wiki/Self-Planting-Saplings)
 
 ## Community
-* [Texture Pack Support](/ExtrabiomesXL/ExtrabiomesXL/wiki/Texture-Pack-Support)
+* [Resource Pack Support](/ExtrabiomesXL/ExtrabiomesXL/wiki/Texture-Pack-Support)
 * [Screenshots](/ExtrabiomesXL/ExtrabiomesXL/wiki/Screenshots)
 * [Forum Signature Banners](/ExtrabiomesXL/ExtrabiomesXL/wiki/Signature-Banners)
 * [Frequently Asked Questions](/ExtrabiomesXL/ExtrabiomesXL/wiki/Frequently-Asked-Questions)
