@@ -1,3 +1,57 @@
+3.16 for Minecraft 1.7.10 October 10, 2014
+-----
+New Features
+
+*Slimes now spawn in Green Swamps (Please note due to an incompatibility between Forge and Optifine, if you are playing single player and have Optifine installed slimes will not spawn in the Green Swamp. If you are connected to a server or playing without Optifine slimes will spawn under the same conditions as they would in a vanilla swamp.)
+
+*Our biomes now have weights that are configurable, allowing some of them to show up more frequently than others. You can also configure them via the config file to make them more likely to spawn. Please keep in mind that these values must be divisible by ten due to a bug is how the selection code works in vanilla/forge.
+
+*Doors are available in all of our types of wood
+
+By default they can have up to 64 in a stack like vanilla doors in 1.8 and you get three from each crafting action. If you want stacks or one or only one item per crafting action you can change the setting in the config file. Like all other mod doors villagers and zombies will not interact with our doors, and our doors are not considered to be part of villages. This will probably not change till Minecraft 1.8 due to how things are coded in minecraft itself.
+
+*Fences are also available for all of out types of wood.
+
+Crafted using four of one type of our planks, two on the left and two on the right, with two sticks in the middle.
+
+*Fence Gates for all of our wood types.
+
+Crafted using four sticks, two on the left and two on the right, with two planks in the middle.
+
+
+Bug Fixes
+
+*Redrock Stairs were missing the 's' to make them plural
+
+*Strawberries should now be able to be disable via the config file
+
+3.16.RC3 for Minecraft 1.7.10 October 5, 2014
+-----
+Change Log
+
+New Features
+
+*Slimes now spawn in Green Swamps (Please note due to an incompatibility between Forge and Optifine, if you are playing single player and have Optifine installed slimes will not spawn in the Green Swamp. If you are connected to a server or playing without Optifine slimes will spawn under the same conditions as they would in a vanilla swamp.)
+
+*Our biomes now have weights that are configurable, allowing some of them to show up more frequently than others. You can also configure them via the config file to make them more likely to spawn. Please keep in mind that these values must be divisible by ten due to a bug is how the selection code works in vanilla/forge.
+
+
+Bug Fixes
+
+*Sakura fence incorrectly called it's self an Acacia Fence
+
+*Scarecrow bug fixes
+
+The scarecrow no longer registers itself globally so it should not cause issues with mods like Artifact.
+
+The scarecrow should also have it's name properly show up in mods that can display entity names such as Waila or Thaumcraft.
+
+*Redrock Stairs were missing the 's' to make them plural.
+
+*Our food, strawberries, chocolate, and chocolate strawberries now use the 1.7.x food mechanics making the compatible with Hunger Overhaul.
+
+*Strawberries should now be able to be disable via the config file.
+
 3.16.RC2 for Minecraft 1.7.10 September 28, 2014
 -----
 Change Log
