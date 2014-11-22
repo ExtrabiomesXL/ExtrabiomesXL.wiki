@@ -1,3 +1,5 @@
+**Donations are no longer accepted.  Thank you.**
+
 **Please note that all ExtrabiomesXL profit goes to Mr. Fibre at the moment.**
 
 When donating, feel free to include your forum name for credit in the personal message. :)
