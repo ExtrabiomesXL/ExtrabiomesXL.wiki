@@ -23,4 +23,5 @@ Donations are in Canadian dollars.
 * **David:** $5.00
 * **Krystyna:** $2.50
 * **Elijah:** $1.00
+* **Wojciech:** $15.00
 
