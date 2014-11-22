@@ -24,4 +24,3 @@ Donations are in Canadian dollars.
 * **Krystyna:** $2.50
 * **Elijah:** $1.00
 
-If you wish to donate, feel free to do so here: http://goo.gl/XgZON and thank you very much!
