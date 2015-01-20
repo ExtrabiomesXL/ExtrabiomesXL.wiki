@@ -16,6 +16,7 @@ The following texture packs provide support for ExtrabiomesXL:
 * [JohnSmith support](http://www.minecraftforum.net/topic/26727-johnsmith-texture-pack-v97-32x-142/page__st__5040#entry19099667) by Baleur for [JohnSmith](http://www.minecraftforum.net/topic/26727-)
 * [JohnSmith Technician's Remix](http://jstr.weebly.com/) by JohnSmith, Glowstrontium, et al
 * [Summerfields support](http://www.mediafire.com/?bwi18dic4iwbuhu) by CuddleWoozle for [Summerfields](http://www.minecraftforum.net/topic/424521-)
+* [Dokucraft support] (http://dokucraft.co.uk/downloads/extrabiomesxl/) by Archibald_TK
 
 ## 64x
 * [Nobody's Pack](http://www.minecraftforum.net/topic/1470103-) by DarkSirNobody
