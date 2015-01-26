@@ -16,15 +16,17 @@ The following texture packs provide support for ExtrabiomesXL:
 * [JohnSmith support](http://www.minecraftforum.net/topic/26727-johnsmith-texture-pack-v97-32x-142/page__st__5040#entry19099667) by Baleur for [JohnSmith](http://www.minecraftforum.net/topic/26727-)
 * [JohnSmith Technician's Remix](http://jstr.weebly.com/) by JohnSmith, Glowstrontium, et al
 * [Summerfields support](http://www.mediafire.com/?bwi18dic4iwbuhu) by CuddleWoozle for [Summerfields](http://www.minecraftforum.net/topic/424521-)
-* [Dokucraft support] (http://dokucraft.co.uk/downloads/extrabiomesxl/) by Archibald_TK
+* [Dokucraft support] (http://dokucraft.co.uk/downloads/extrabiomesxl/) by Archibald_TK - updated 1/20/15
 
 ## 64x
+* [DeltaCraft] (http://www.minecraftforum.net/forums/mapping-and-modding/resource-packs/1244323-deltacraft-texturepack-mod-addons) by DeltaStrium - updated 1/26/15
 * [Nobody's Pack](http://www.minecraftforum.net/topic/1470103-) by DarkSirNobody
 * [Soartex Fanver](http://www.minecraftforum.net/topic/824150-) by SoartexFanver
 * [T42](http://minecraft.nitrousbutterfly.com/) by tpelham42
 * [Zedercraft] (http://www.minecraftforum.net/topic/1739236-64x-152snapshot-13w21a-zedercraft-texturepack-now-with-aether-2-support/) by Zeder95
 
 ## 128x
+* [DeltaCraft] (http://www.minecraftforum.net/forums/mapping-and-modding/resource-packs/1244323-deltacraft-texturepack-mod-addons) by DeltaStrium - updated 1/26/15
 *  [vonDoomCraft] (https://www.dropbox.com/s/njotfb5cbarg2og/vonDoomCraft_ExtrabiomesXL_v3.16.0.zip?dl=0) by druha - Updated 10/10/14
 
 ## Multiple Resolutions
