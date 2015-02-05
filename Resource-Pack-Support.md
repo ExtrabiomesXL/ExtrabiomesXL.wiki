@@ -30,7 +30,6 @@ The following texture packs provide support for ExtrabiomesXL:
 *  [vonDoomCraft] (https://www.dropbox.com/s/njotfb5cbarg2og/vonDoomCraft_ExtrabiomesXL_v3.16.0.zip?dl=0) by druha - Updated 10/10/14
 
 ## Multiple Resolutions
-* [NP Texture Pack](http://minecrafthdtexture.com) by Nuttyprot
 * [Sphax BDCraft support](http://bdcraft.net/community/pbdc-patches-rel/extrabiomesxl-t154.html) by HanFox and Sphax BDCraft](http://bdcraft.net/) by Cybermaxke 
 * [Delta-NP Extrabiomes XL] (http://www.minecraftforum.net/topic/1747506-151147deltacraft-modpack-texture-addonsfixes/) by DrakeBD
 
