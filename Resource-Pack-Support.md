@@ -19,18 +19,18 @@ The following texture packs provide support for ExtrabiomesXL:
 * [Dokucraft support] (http://dokucraft.co.uk/downloads/extrabiomesxl/) by Archibald_TK - updated 1/20/15
 
 ## 64x
-* [DeltaCraft] (http://www.minecraftforum.net/forums/mapping-and-modding/resource-packs/1244323-deltacraft-texturepack-mod-addons) by DeltaStrium - updated 1/26/15
+* [DeltaCraft] (http://deltacraft.deltastrium.com/texture-packs/mod-support/delta-np-extrabiomesxl) by DeltaStrium - updated 1/26/15
 * [Nobody's Pack](http://www.minecraftforum.net/topic/1470103-) by DarkSirNobody
 * [Soartex Fanver](http://www.minecraftforum.net/topic/824150-) by SoartexFanver
 * [T42](http://minecraft.nitrousbutterfly.com/) by tpelham42
 * [Zedercraft] (http://www.minecraftforum.net/topic/1739236-64x-152snapshot-13w21a-zedercraft-texturepack-now-with-aether-2-support/) by Zeder95
 
 ## 128x
-* [DeltaCraft] (http://www.minecraftforum.net/forums/mapping-and-modding/resource-packs/1244323-deltacraft-texturepack-mod-addons) by DeltaStrium - updated 1/26/15
+* [DeltaCraft] (http://deltacraft.deltastrium.com/texture-packs/mod-support/delta-np-extrabiomesxl) by DeltaStrium - updated 1/26/15
 *  [vonDoomCraft] (https://www.dropbox.com/s/njotfb5cbarg2og/vonDoomCraft_ExtrabiomesXL_v3.16.0.zip?dl=0) by druha - Updated 10/10/14
 
 ## Multiple Resolutions
 * [Sphax BDCraft support](http://bdcraft.net/community/pbdc-patches-rel/extrabiomesxl-t154.html) by HanFox and Sphax BDCraft](http://bdcraft.net/) by Cybermaxke 
-* [Delta-NP Extrabiomes XL] (http://www.minecraftforum.net/topic/1747506-151147deltacraft-modpack-texture-addonsfixes/) by DrakeBD
+* [Delta-NP Extrabiomes XL] (http://deltacraft.deltastrium.com/texture-packs/mod-support/delta-np-extrabiomesxl) by DeltaStrium - updated 1/26/15
 
 Please leave a message in our forum thread if you have created a pack you would like included.
