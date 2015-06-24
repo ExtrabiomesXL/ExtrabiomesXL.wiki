@@ -1,3 +1,31 @@
+3.16.2 for Minecraft 1.7.10 April 24, 2015
+-----
+Bug Fixes
+
+Changelog
+
+*Fixed Treecapitator support.
+
+*Added the ability to disable quicksand to the config file.
+
+*Also added the ability to disable cracked sand, but this behavior is currently untested if you leave wasteland biomes enabled.
+
+*Added the ability to disable “legendary” oak generation to the config file.
+
+*Merged in a lot of localization updates from the community for:  
+
+French  
+
+French Canadian  
+
+Italian  
+
+Brazilian Portuguese  
+
+Russian
+
+*Fix for disabled Forestry backpacks crashing things.
+
 3.16 for Minecraft 1.7.10 October 10, 2014
 -----
 New Features
